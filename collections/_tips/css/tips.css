@@ -1059,8 +1059,12 @@
 
 .resource-tips .keyboard-accessible .menu-button:hover, .resource-tips .keyboard-accessible .menu-button:focus {
     background: #bababa;
-    outline: 0;
+    /* outline: 0; */ /* APEX: removed — see :focus-visible below */
     text-decoration: underline
+}
+.resource-tips .keyboard-accessible .menu-button:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
 }
 
 .resource-tips .keyboard-accessible .menu-button:active {
@@ -1088,7 +1092,10 @@
 }
 
 .resource-tips .keyboard-accessible .menu:focus {
-    outline: 0
+    /* outline: 0; */ /* APEX: removed — see :focus-visible below */}
+.resource-tips .keyboard-accessible .menu:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
 }
 
 .resource-tips .keyboard-accessible .menu[aria-hidden=true] {
