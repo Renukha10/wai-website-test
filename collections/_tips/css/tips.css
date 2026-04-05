@@ -1217,3 +1217,9 @@
 .icon-in-title {
     stroke-width: 1px;
 }
+
+/* APEX a11y auto-fix: WCAG 2.4.7 — visible focus indicator */
+:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 2px;
+}
