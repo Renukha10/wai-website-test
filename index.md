@@ -20,7 +20,7 @@ inline_css: |
 <section class="default-grid teaser making-web-accessible" aria-labelledby="mwa-title">
   <header class="inner teaser-h">
     <h2 id="mwa-title">
-      <span class="title">Making the Web Accessible</span>
+      <h2 class="title">Making the Web Accessible</h2>
     </h2>
     <p class="subtitle">Strategies, standards, and supporting resources to help you make the Web more accessible to people with disabilities.</p>
   </header>
