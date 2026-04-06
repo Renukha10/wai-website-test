@@ -165,7 +165,7 @@ The images of the stars are generated using <abbr title="Scalable Vector Graphic
 	type="radio" name="rating" class="visuallyhidden">
 	<label for="star0">
 		<span class="visuallyhidden">0 Stars</span>
-		<svg viewBox="0 0 512 512">
+		<svg viewBox="0 0 512 512" role="img" aria-label="Description of graphic">
 			<g stroke-width="70" stroke-linecap="square">
 						<path d="M91.5,442.5 L409.366489,124.633512"></path>
 						<path d="M90.9861965,124.986197 L409.184248,443.184248"></path>
