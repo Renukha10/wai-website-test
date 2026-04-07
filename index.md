@@ -20,7 +20,7 @@ inline_css: |
 <section class="default-grid teaser making-web-accessible" aria-labelledby="mwa-title">
   <header class="inner teaser-h">
     <h2 id="mwa-title">
-      <span class="title">Making the Web Accessible</span>
+      <h2 class="title">Making the Web Accessible</h2>
     </h2>
     <p class="subtitle">Strategies, standards, and supporting resources to help you make the Web more accessible to people with disabilities.</p>
   </header>
@@ -39,7 +39,7 @@ inline_css: |
     </div>
   </div>
   <div class="inner hidesection">
-    <button class="showhidebutton" data-target=".making-web-accessible .inner:not(.hidesection)" aria-expanded="true" data-showhidebuttonid="homepage-making-web-accessible" data-showtext="Show information about W3C, WAI, You" data-hidetext="Hide Section">Hide Section</button>
+    <button class="showhidebutton" data-target=".making-web-accessible .inner:not(.hidesection)" aria-expanded="true" data-showhidebuttonid="homepage-making-web-accessible" data-showtext="Show information about W3C, WAI, You" data-hidetext="Hide Section" aria-controls="making-web-accessible">Hide Section</button>
   </div>
 </section>
 
