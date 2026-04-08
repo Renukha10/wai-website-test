@@ -45,7 +45,7 @@ Mark up different regions of web pages and applications, so that they can be ide
 
 ## Page header
 
-{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-header.png" srcset="tutorials/page-structure/page-structure-header.png, tutorials/page-structure/page-structure-header@2x.png 2x, tutorials/page-structure/page-structure-header@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Most websites have a region at the top of every page that contains site-wide information, such as the website logo, search function, and navigation options. HTML5 provides the `<header>` element, which can be used to define such a region.
+{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-header.png" srcset="tutorials/page-structure/page-structure-header.png, tutorials/page-structure/page-structure-header.png 2x, tutorials/page-structure/page-structure-header@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Most websites have a region at the top of every page that contains site-wide information, such as the website logo, search function, and navigation options. HTML5 provides the `<header>` element, which can be used to define such a region.
 
 {::nomarkdown}
 {% include box.html type="start" title="Note" class="simple notes" %}
@@ -79,7 +79,7 @@ View a [complete code example](/tutorials/page-structure/example/) for all regio
 
 ## Page footer
 
-{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-footer.png" srcset="tutorials/page-structure/page-structure-footer.png, tutorials/page-structure/page-structure-footer@2x.png 2x, tutorials/page-structure/page-structure-footer@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Similar to the page header, most websites also have a region at the bottom of every page that contains site-wide information, such as copyright information, privacy statements, or disclaimers. HTML5 provides the `<footer>` element, which can be used to define such a region.
+{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-footer.png" srcset="tutorials/page-structure/page-structure-footer.png, tutorials/page-structure/page-structure-footer.png 2x, tutorials/page-structure/page-structure-footer@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Similar to the page header, most websites also have a region at the bottom of every page that contains site-wide information, such as copyright information, privacy statements, or disclaimers. HTML5 provides the `<footer>` element, which can be used to define such a region.
 
 {::nomarkdown}
 {% include box.html type="start" title="Note" class="simple notes" %}
@@ -109,7 +109,7 @@ View a [complete code example](/tutorials/page-structure/example/) for all regio
 
 ## Navigation
 
-{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-navigation.png" srcset="tutorials/page-structure/page-structure-navigation.png, tutorials/page-structure/page-structure-navigation@2x.png 2x, tutorials/page-structure/page-structure-navigation@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} The HTML5 `<nav>` element can be used to identify a navigation menu. A web page can have any number of navigation menus. Use [labels](/tutorials/page-structure/labels/) to identify each navigation menu.
+{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-navigation.png" srcset="tutorials/page-structure/page-structure-navigation.png, tutorials/page-structure/page-structure-navigation.png 2x, tutorials/page-structure/page-structure-navigation@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} The HTML5 `<nav>` element can be used to identify a navigation menu. A web page can have any number of navigation menus. Use [labels](/tutorials/page-structure/labels/) to identify each navigation menu.
 
 {::nomarkdown}
 {% include box.html type="start" title="Code Snippet" class="example" %}
@@ -137,7 +137,7 @@ The [Menus tutorial](/tutorials/menus/) provides more details on creating menus.
 
 ## Main content
 
-{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-main.png" srcset="tutorials/page-structure/page-structure-main.png, tutorials/page-structure/page-structure-main@2x.png 2x, tutorials/page-structure/page-structure-main@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Use the HTML5 `<main>` element to identify the main content region of a web page or application.
+{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-main.png" srcset="tutorials/page-structure/page-structure-main.png, tutorials/page-structure/page-structure-main.png 2x, tutorials/page-structure/page-structure-main@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Use the HTML5 `<main>` element to identify the main content region of a web page or application.
 
 {::nomarkdown}
 {% include box.html type="start" title="Code Snippet" class="example" %}
@@ -156,7 +156,7 @@ The [Menus tutorial](/tutorials/menus/) provides more details on creating menus.
 
 ## Complementary content
 
-{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-aside.png" srcset="tutorials/page-structure/page-structure-aside.png, tutorials/page-structure/page-structure-aside@2x.png 2x, tutorials/page-structure/page-structure-aside@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Use the HTML5 `<aside>` element to identify regions that support the main content, yet are separate and meaningful sections on their own; For example, a side note explaining or annotating the main content.
+{::nomarkdown}{% include image.html src="tutorials/page-structure/page-structure-aside.png" srcset="tutorials/page-structure/page-structure-aside.png, tutorials/page-structure/page-structure-aside.png 2x, tutorials/page-structure/page-structure-aside@3x.png 3x" alt="" class="small right" %}{:/nomarkdown} Use the HTML5 `<aside>` element to identify regions that support the main content, yet are separate and meaningful sections on their own; For example, a side note explaining or annotating the main content.
 
 {::nomarkdown}
 {% include box.html type="start" title="Code Snippet" class="example" %}

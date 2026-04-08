@@ -64,7 +64,7 @@ Certains lecteurs multimédia ne sont pas accessibles pour les personnes en situ
 {% include toc.html type="end" %}
 {:/}
 
-## Introduction
+# Introduction
 
 Les navigateurs modernes fournissent un lecteur multimédia par défaut. La plupart ont des fonctionnalités limitées pour prendre en compte l'accessibilité.
 

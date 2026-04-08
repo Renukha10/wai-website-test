@@ -92,8 +92,8 @@ Web无障碍对*无*残疾人士亦有好处，例如:
 
 -   人们使用手机、智能手表、智能电视等具有小屏幕、不同输入模式的设备等
 -   随着年龄的增长能力发生变化的老年人
--   有“暂时性残疾”的人，如手臂骨折或眼镜丢失
--   有“情境限制”的人，例如在明亮的阳光下或在无法听音频的环境中
+-   有"暂时性残疾"的人，如手臂骨折或眼镜丢失
+-   有"情境限制"的人，例如在明亮的阳光下或在无法听音频的环境中
 -   使用慢速互联网连接，或带宽有限或昂贵的人
 
 有关无障碍设施对残疾人士的重要性及在不同情况下对每个人的重要性的例子，请参阅:<br>
@@ -139,7 +139,7 @@ Web为许多残疾人提供了前所未有的获取信息和互动的可能性�
 
 ## 使Web无障碍 {#making}
 
-Web无障碍依赖于几个共同工作的组件，包括Web技术、Web浏览器和其他“用户代理”、创作工具和网站。
+Web无障碍依赖于几个共同工作的组件，包括Web技术、Web浏览器和其他"用户代理"、创作工具和网站。
 
 W3C Web无障碍推进 ([WAI](/about/participating/))开发描述无障碍解决方案的技术规范、指南、技术和支持资源。这些被认为是无障碍网页的国际标准;例如, <abbr title="Web Content Accessibility Guidelines (WCAG)">WCAG</abbr> 2.0 也是 <abbr title="International Organization for Standardization">ISO</abbr>标准: ISO/<abbr title="International Electrotechnical Commission">IEC</abbr> 40500。
 
@@ -147,7 +147,7 @@ W3C Web无障碍推进 ([WAI](/about/participating/))开发描述无障碍解决
 {% include box.html type="start" h="3" title="更多关于如何使Web无障碍" class="simple aside" %}
 {:/}
 
--   有关无障碍方面的更多信息请参见 [[web无障碍的基本组成部分]](/fundamentals/components/).
+-   有关无障碍方面的更多信息请参见 [[web无障碍的基本组成部分]](/fundamentals/components/)。
 -   Web内容无障碍指南(WCAG), 创作工具无障碍指南(ATAG), 富互联网应用(ARIA), [[W3C无障碍标准概览]](/standards-guidelines/)中介绍了其他重要资源。
 -   要了解更多关于W3C WAI如何通过多方利益攸关方、国际参与开发材料以及如何做出贡献的信息，请参见 [[关于WAI]](/about/) and [[参与WAI]](/about/participating/)。
 

@@ -125,6 +125,6 @@ The WAI-ARIA documents follow the W3C format for technical specifications which 
 
 The WAI-ARIA technical documents are developed by the Accessible Rich Internet Applications Working Group ([ARIA WG](/about/groups/ariawg/)), which is part of the World Wide Web Consortium ([W3C](https://www.w3.org/)) Web Accessibility Initiative ([WAI](/WAI/)). For more information about the working group, see the [ARIA WG public page](/about/groups/ariawg/).
 
-[[How WAI Develops Accessibility Guidelines through the W3C Process: Milestones and Opportunities to Contribute]](/standards-guidelines/w3c-process/) describes formal periods for public review. Opportunities for review and comment of WAI documents are announced on the [WAI home page](/WAI/) and [WAI Interest Group](/about/groups/waiig/) mailing list. An email address for sending comments is included in the "Status of this Document" section.
+[[How WAI Develops Accessibility Guidelines through the W3C Process: Milestones and Opportunities to Contribute]](/standards-guidelines/w3c-process/) describes formal periods for public review. Opportunities for review and comment of WAI documents are announced on the [WAI home page](/WAI/), [ARIA participants page](https://www.w3.org/groups/wg/aria/participants), and [WAI Interest Group](/about/groups/waiig/) mailing list. An email address for sending comments is included in the "Status of this Document" section.
 
 Opportunities for contributing to WAI-ARIA and other WAI work are introduced in [Participating in WAI](/about/participating/).

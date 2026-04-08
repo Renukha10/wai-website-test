@@ -26,4 +26,4 @@ footer: >
 
 * Under "Other Design and Development Resources" heading, added new third bullet:
   `[Cognitive Accessibility Guidance](/WCAG2/supplemental/#cognitiveaccessibilityguidance)`<br>
-  `: Provides objecties and design patterns to improve accessibility for people with cognitive and learning disabilitie. Introduced in [About Supplemental Guidance](/WCAG2/supplemental/about/).`<br>
+  `: Provides objectives and design patterns to improve accessibility for people with cognitive and learning disabilities. Introduced in [About Supplemental Guidance](/WCAG2/supplemental/about/).`<br>

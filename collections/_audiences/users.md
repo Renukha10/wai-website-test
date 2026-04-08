@@ -18,6 +18,8 @@ footer: >
 
 This page provides a starting point for information that is particularly relevant to web users, people with disabilities, and advocates.
 
+## Teach & Advocate
+
 [Introduction to Web Accessibility](/fundamentals/accessibility-intro/)
 : Includes links to videos and to lots more information that you might want to read now or later.<br/>We encourage you to read this page even if you know a lot about accessibility.
 

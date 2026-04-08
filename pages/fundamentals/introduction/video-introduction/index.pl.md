@@ -131,7 +131,7 @@ Jeśli szukasz przykładów filmów z audiodeskrypcją, zobacz [Perspektywy dost
       <td>Osoba z drżeniem rąk, która z trudem używa myszy</td>
     </tr>
     <tr>
-      <td>W rzeczywistości każdy ma lepsze doświadczenia w użytkowaniu dzięki ulepszonemu układowi i projektowi.</td>
+      <td>W rzeczywistości każdy ma lepsze doświadczenia w użytkowaniu dzięki ulepszonemu układzie i projektowi.</td>
       <td>Dwie osoby uśmiechają się radośnie, oglądając dobrze zaprojektowaną stronę internetową.</td>
     </tr>
     <tr>
@@ -208,15 +208,15 @@ Istnieje kilka tłumaczeń całej tej strony internetowej. Łącza do nich znajd
 
 Aby uzyskać tłumaczenia w obszarze napisów na dole filmu:
 
-1. Wybierz <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom;" alt=""> „Napisy”.
+1. Wybierz <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom;" alt="przycisk napisów"> „Napisy".
 
 2. Wybierz język.
 
 Aby uzyskać tłumaczenia w oddzielnym obszarze transkrypcji:
 
-1. Wybierz „Pokaż transkrypcję”.<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' alt="">
+1. Wybierz „Pokaż transkrypcję".<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' alt="przycisk pokaż transkrypcję">
 
-2. Użyj menu rozwijanego „Język”, aby wybrać napisy.<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="">
+2. Użyj menu rozwijanego „Język", aby wybrać napisy.<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="menu zawsze do wyboru języka">
 
 ### Przetłumacz na inny język
 

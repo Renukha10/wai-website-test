@@ -60,7 +60,7 @@ We hope you'll find accessibility work on this page that you are interested in c
 
 ### Developing New Standards
 
-* **WAI-Adapt** enables users to adapt (or ‘personalize’) how content is presented to meet their needs and preferences. [[WAI-Adapt Overview]](/adapt/) _[APA WG, WAI-Adapt TF]_
+* **WAI-Adapt** enables users to adapt (or 'personalize') how content is presented to meet their needs and preferences. [[WAI-Adapt Overview]](/adapt/) _[APA WG, WAI-Adapt TF]_
 
 * **Spoken Presentation** technical standards will enable screen readers and voice assistants to pronounce words correctly. [[Pronunciation Overview]](/pronunciation/) _[APA WG, Spoken Presentation TF]_
 
@@ -109,7 +109,7 @@ We plan to publish the following documents in March 2026:<!-- To learn about "Ca
 
 Recent publications and other announcements are listed on the **[News page](/news/)**.
 
-### Get Updated
+### Get Updated {#get-updated}
 
 To get news via email, LinkedIn, Mastodon, or Atom/RSS feed when these and other accessibility documents are _ready for review_ or _published as final_, see **[[Subscribe to WAI News]](/news/subscribe/)**.
 
@@ -153,7 +153,7 @@ To learn about contributing to W3C WAI accessibility work generally, **see [[Par
 
 **We look forward to your contributions to making the digital technology more accessible to people with disabilities!**
 
-### Who is We
+### Who is We {#who-is-we}
 
 "We" is:
 
@@ -222,7 +222,7 @@ To learn about contributing to W3C WAI accessibility work generally, **see [[Par
 * 21 January 2025
   * Removed Collaboration Tools Accessibility User Requirements from [Upcoming Publications list](/update/#upcoming-publications) because we published it today
 * 15 January 2025
-  * From Current Work Highlights, removed Collaboration Tools Accessibility User Requirements (“CTAUR”)  because we are the process of publishing it
+  * From Current Work Highlights, removed Collaboration Tools Accessibility User Requirements ("CTAUR")  because we are the process of publishing it
   * Removed WCAG 3 Working Draft from [Upcoming Publications list](/update/#upcoming-publications) because we published an updated draft in December 2024
 * 22 November 2024
   * Updated [Upcoming Publications list](/update/#upcoming-publications)
@@ -244,13 +244,13 @@ To learn about contributing to W3C WAI accessibility work generally, **see [[Par
 * 30 April 2024
   * Just updated the dates in [Upcoming Publications list](/update/#upcoming-publications)
 * 26 March 2024
-  * Updated call for volunteer reviewers in [How to Get Involved](/update/##participate).
+  * Updated call for volunteer reviewers in [How to Get Involved](/update/#participate).
 * 27 February 2024
   * Removed [Digital Publishing WAI-ARIA Module 1.1](https://www.w3.org/TR/dpub-aria-1.1/) and [Digital Publishing Accessibility API Mappings 1.1](https://www.w3.org/TR/dpub-aam-1.1/)   from [Upcoming Publications list](/update/#upcoming-publications) since we published them today as "Candidate Recommendations"
   * Updated W3C WAI Staff listing
   * Swapped order of "Applying WCAG to ICT" and "EPUB Accessibility"
 * 14 February 2024
-  * Added [Translating Resources section](/update/#translating-resources) and more about translations under [How to Get Involved](/update/##participate).
+  * Added [Translating Resources section](/update/#translating-resources) and more about translations under [How to Get Involved](/update/#participate).
   * Added Easy Checks under the [Testing Accessibility section](/update/#testing-accessibility-evaluation-tools).
   * Removed inactive work.
 * 1 February 2024

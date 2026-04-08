@@ -216,7 +216,7 @@ Optional ideas to support assessment:
 
 Optional ideas to support assessment:
 
-* Practical &mdash; Supervise students using  mechanisms that assistive technologies provide to move to next and previous image and to show all the images of a web page in an isolated list. Assess students’ knowledge of mechanisms of assistive technologies to move through images.
+* Practical &mdash; Supervise students using  mechanisms that assistive technologies provide to move to next and previous image and to show all the images of a web page in an isolated list. Assess students' knowledge of mechanisms of assistive technologies to move through images.
 * Guided Quiz &mdash; Give students a set of images in the context of a website and ask students to provide their type and possible text alternative. Assess how students identify different types of images and provide text alternatives based on their purpose and context.
 * Portfolio &mdash; Students add different types of images to the website they are building. Assess how students code images and how they provide text alternatives based on their knowledge or with the help of other roles.
 

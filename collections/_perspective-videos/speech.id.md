@@ -98,7 +98,8 @@ Pelajari lebih lanjut {#resources}
     -   [Kaseem, remaja penyandang disabilitas rungu dan disabilitas netra](/people-use-web/user-stories/#teenager)
     -   [Preety, siswa sekolah menengah yang memiliki Gangguan pemusatan perhatian dan hiperaktivitas (ADHD) serta disleksia](/people-use-web/user-stories/#classroomstudent)
 -   **[Gambaran Umum Pedoman Aksesibilitas Konten Web (WCAG)](/standards-guidelines/wcag/):**
-    -   [Kriteria Sukses terkait "gambar" dan "struktur"](https://www.w3.org/WAI/WCAG21/quickref/?tags=images%2Cstructure)
+    -   [Kriteria Sukses terkait "gambar" dan "struktur"](https://www.w3.org/WAI/WCAG22/quickref/?tags=images%2Cstructure) (WCAG 2.2)
+    -   [Kriteria Sukses terkait "gambar" dan "struktur"](https://www.w3.org/WAI/WCAG21/quickref/?tags=images%2Cstructure) (WCAG 2.1)
 -   **Penerapan pada Perangkat Seluler:**
     -   [Objek nonteks (gambar, suara, video) tanpa Alternatif teks](/standards-guidelines/shared-experiences/#non-text)
     -   [Informasi disampaikan hanya melalui CSS (format visual)](/standards-guidelines/shared-experiences/#visual-formatting)

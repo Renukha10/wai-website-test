@@ -32,6 +32,11 @@ footer: >
   <p>Première publication en mars 2006.<br>Historique : précédemment intitulé "Améliorations à court terme de l'accessibilité de votre site Web" et "Améliorer l'accessibilité de votre site Web".</p>
   <p><strong>Rédacteur : </strong><a href="https://www.w3.org/People/shadi/">Shadi Abou-Zahra</a>. Rédacteurs précédents : <a href="https://www.w3.org/People/kevin">Kevin White</a> et <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.  Contributeurs précédents : Sharron Rush, Anna Belle Leiserson, Judy Brewer, et les <a href="https://www.w3.org/groups/wg/eowg/participants/">participants au groupe de travail Éducation et Promotion (<abbr lang="en" title="Education and Outreach Working Group">EOWG</abbr>)</a>.</p>
   <p>Développé par le groupe de travail Éducation et Promotion (<a href="http://www.w3.org/WAI/EO/"><abbr>EOWG</abbr></a>). Initialement développé avec le soutien du projet <a href="https://www.w3.org/WAI/TIES/"><abbr lang="en" title="Web Accessibility Initiative: Training, Implementation, Education, Support">WAI-TIES</abbr></a>, mis à jour par la suite avec le soutien du projet <a href="https://www.w3.org/WAI/ACT/"><abbr lang="en" title="Web Accessibility Initiative - Cooperation Framework for Guidance on Advanced Technologies, Evaluation Methodologies, and Research Agenda Setting to Support eAccessibility">WAI-ACT</abbr></a>, puis du projet <a href="https://www.w3.org/WAI/DEV/"><abbr>WAI-DEV</abbr></a>.</p>
+
+resource_links:
+  - title: "Stratégies de réparations provisoires"
+    href: /wai-website/planning/interim-repairs/fr
+    style: "text-decoration: underline;"
 ---
 
 {::nomarkdown}
@@ -62,7 +67,7 @@ Ressources essentielles pour les designers et les développeurs {#resources}
 - [[Conseils pour démarrer]](/tips/)&nbsp;— Considérations d'ordre pratique, illustrées par des exemples, pour la conception, la rédaction et le développement de contenus Web accessibles.
 - [[Tutoriels pour l'accessibilité Web]](/tutorials/)&nbsp;—
     Informations détaillées sur des thèmes spécifiques, et conseils pour répondre aux exigences d'accessibilité.
-- [Comment répondre aux exigences des WCAG (aide-mémoire)](https://www.w3.org/WAI/WCAG22/quickref/) — Un aide-mémoire personnalisable des Règles pour l’accessibilité des contenus Web (WCAG)&nbsp;2.
+- [Comment répondre aux exigences des WCAG (aide-mémoire)](https://www.w3.org/WAI/WCAG22/quickref/) — Un aide-mémoire personnalisable des Règles pour l'accessibilité des contenus Web (WCAG)&nbsp;2.
 
 Qu'est-ce que l'accessibilité&nbsp;? {#understand}
 ----------------------

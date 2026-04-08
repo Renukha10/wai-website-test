@@ -43,7 +43,7 @@ Web Accessibility Initiative (WAI) website content posted since May 2018 meets W
 <h2 id="feedback">Feedback</h2>
 <p>We welcome your feedback on the accessibility of the WAI website. Please let us know if you encounter accessibility barriers.</p>
 <ul>
-<li>E-mail: <a href="mailto:wai@w3.org?subject=%5BWAI%20site%20accessibility%5D%20">wai@w3.org</a></li>
+<li>E-mail: <a href="mailto:wai@w3.org?subject=%5BWAI%20site%20accessibility%5D%20">Send an email about WAI website accessibility</a></li>
 <li>Phone number and postal address: see <a href="https://www.w3.org/contact/#hq">Business address for W3C, Inc.</a></li>
 </ul>
 <p>We  usually respond to accessibility feedback from e-mail within 3-5 business days. Sometimes it can take up to 3 weeks. If you do not receive a reply to e-mail within 10 business days, you can contact Shawn Henry at +1-617-395-7664.</p>

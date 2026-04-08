@@ -52,14 +52,14 @@ In [Tables tutorial](/tutorials/tables/)
   * [GitHub PR #726](https://github.com/w3c/wai-tutorials/pull/726)
 
 In [Images tutorial](/tutorials/images/)
-* Updating link text in [An <code>alt</code> Decision Tree](/tutorials/images/decision-tree/)
+* Updating link text in [An <code>alt</code> Decision Tree](/tutorials/images/decision-tree/) (<span lang="en" dir="auto" translate="no">English (original)</span>)
   * [GitHub PR #774](https://github.com/w3c/wai-tutorials/pull/774)
 
 Added notes about responsive design/smaller screen considerations to:
 * [Page Structure > Page Regions](/tutorials/page-structure/regions/)
-* [Menus > Structure](/tutorials/menus/structure/)
+* [Menus > Structure](/tutorials/menus/structure/) (Menus tutorial)
 * [Forms > Labeling Controls](/tutorials/forms/labels/)
-* [Carousels > Styling](/tutorials/carousels/styling/)
+* [Carousels > Structure](/tutorials/carousels/structure/) (Carousels tutorial)
 
 ## January 2024
 
@@ -98,12 +98,12 @@ Fixing some issues:
 * Substantive clarification and simplification of the language from the previously published draft
 * Page Structure:
   * Vastly expanded page structure tutorial
-  * Rename “Page Sections” to “Page Regions” to clarify terminology, added example images
-  * Add a “Labeling Regions” page
+  * Rename "Page Sections" to "Page Regions" to clarify terminology, added example images
+  * Add a "Labeling Regions" page
   * Clarify the headings page, including a better description of ranks and example images for different uses of headings.
-  * Move “articles” and “sections” from the “Page Sections” page to the “Content Structure” page
+  * Move "articles" and "sections" from the "Page Sections" page to the "Content Structure" page
   * Clarify and expand on the ordered, unordered, and description lists
-  * Remove “Styling” and “In-page Navigation” pages to focus the tutorial
+  * Remove "Styling" and "In-page Navigation" pages to focus the tutorial
   * Add an example that shows all techniques used
 * Menus:
   * Clearer language and structure on the structure page

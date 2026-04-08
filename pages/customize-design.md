@@ -47,18 +47,18 @@ This page shows you how to change text size, text and background colors, and oth
 ## Change text size with zoom
 
   <p>Most web browsers let you increase and decrease the size of text, images, and other web page content with "zoom" features. Some browsers let you choose to zoom only the text size.</p>
-  <p>To change the zoom in most browsers, press the following two keys at the same time:</p>
+  <h3>To change the zoom in most browsers, press the following two keys at the same time:</h3>
   <ul>
     <li>In Windows, Linux, and Chrome OS:
       <ul>
-        <li>To zoom bigger: Press ‘Ctrl’ and ‘+’ keys</li>
-        <li>To zoom smaller: Press ‘Ctrl’ and ‘-’ keys</li>
+        <li>To zoom bigger: Press 'Ctrl' and '+' keys</li>
+        <li>To zoom smaller: Press 'Ctrl' and '-' keys</li>
       </ul>
     </li>
     <li>Mac OS:
       <ul>
-        <li>To zoom bigger: Press ‘⌘’ and ‘+’ keys</li>
-        <li>To zoom smaller: Press ‘⌘’ and ‘-’ keys</li>
+        <li>To zoom bigger: Press '⌘' and '+' keys</li>
+        <li>To zoom smaller: Press '⌘' and '-' keys</li>
       </ul>
     </li>
   </ul>
@@ -84,7 +84,7 @@ Other text and color settings are available in Reader View.
 
 ## Reader view
 
-Most browsers offer a ‘Reader View’ or ‘Reading View’ that shows just the main content; it gets rid of navigation, ads, etc. Some browsers let you set the text font, text size, text color, background color, and line spacing in Reader View.
+Most browsers offer a 'Reader View' or 'Reading View' that shows just the main content; it gets rid of navigation, ads, etc. Some browsers let you set the text font, text size, text color, background color, and line spacing in Reader View.
 
 * [Apple Safari &mdash; Hide distractions when reading articles on Mac](https://support.apple.com/en-ca/guide/safari/sfri32632/mac)
 * [Mozilla Firefox &mdash; Reader View for clutter-free web pages](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages)
@@ -118,4 +118,3 @@ We chose to provide these instructions so that users can learn how to change the
 ### No Endorsement
 
 **Note:** The World Wide Web Consortium (W3C) does not endorse specific web browsers or extensions and does not recommend one over another. While some common browsers are included in this page, mention of a specific browser does not imply endorsement or recommendation.
-

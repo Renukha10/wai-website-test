@@ -86,15 +86,18 @@ Los tutoriales proporcionan orientación para crear componentes que cumplen con 
 
 ## Otros recursos de diseño y desarrollo
 
-[Cómo seguir las pautas WCAG 2 (Guía rápida)](https://www.w3.org/WAI/WCAG22/quickref/)
-: Guía personalizable y de referencia a las Pautas de Accesibilidad para el Contenido Web (WCAG), sus requisitos (criterios de conformidad) y técnicas.
+### Cómo seguir las pautas WCAG 2 (Guía rápida)
 
-[Guía de prácticas de autoría WAI-ARIA (APG)](/ARIA/apg/)
-: Proporciona aproximaciones, consejos y ejemplos para ayudar a los desarrolladores de aplicaciones web a hacer widgets, navegación y comportamientos accesibles a través de los roles, estados y propiedades de WAI-ARIA (Accessible Rich Internet Applications).
+[Guía personalizable y de referencia a las Pautas de Accesibilidad para el Contenido Web (WCAG), sus requisitos (criterios de conformidad) y técnicas.](https://www.w3.org/WAI/WCAG22/quickref/)
 
-[Orientación para la accesibilidad cognitiva](/WCAG2/supplemental/#cognitiveaccessibilityguidance)
-: Proporciona objetivos y patrones de diseño destinados a mejorar la accesibilidad para las personas con discapacidades cognitivas y del aprendizaje. Presentado en el documento [sobre las orientaciones suplementarias](/WCAG2/supplemental/about/).
+### Guía de prácticas de autoría WAI-ARIA (APG)
 
-[Desarrollando sitios web para personas mayores: cómo se aplica WCAG](/older-users/developing/)
-: Enumera casos de éxito y técnicas WCAG específicos que mejoran la accesibilidad y la usabilidad para las personas mayores particularmente.
-{:.paragraph-like}
+[Proporciona aproximaciones, consejos y ejemplos para ayudar a los desarrolladores de aplicaciones web a hacer widgets, navegación y comportamientos accesibles a través de los roles, estados y propiedades de WAI-ARIA (Accessible Rich Internet Applications).](/ARIA/apg/)
+
+### Orientación para la accesibilidad cognitiva
+
+[Proporciona objetivos y patrones de diseño destinados a mejorar la accesibilidad para las personas con discapacidades cognitivas y del aprendizaje. Presentado en el documento [sobre las orientaciones suplementarias](/WCAG2/supplemental/about/).](/WCAG2/supplemental/#cognitiveaccessibilityguidance)
+
+### Desarrollando sitios web para personas mayores: cómo se aplica WCAG
+
+[Enumera casos de éxito y técnicas WCAG específicos que mejoran la accesibilidad y la usabilidad para las personas mayores particularmente.](/older-users/developing/)

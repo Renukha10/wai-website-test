@@ -1,6 +1,6 @@
 ---
 # Translation instructions are after the "#" character in this first section. They are comments that do not show up in the web page. You do not need to translate the instructions after "#".
-# In this first section, do not translate the words before a colon. For example, do not translate "title:". Do translate the text after "title:".
+# In this first section, do not translate the words before a colon. For example, do not translate "title:". For example, do not translate "title:". Do translate the text after "title:".
 title: "Cognitive Accessibility at W3C"
 lang: en   # Change "en" to the translated-language shortcode
 last_updated: 2024-04-25  # Keep the date of the English version
@@ -74,7 +74,7 @@ Specific examples of cognitive and learning disabilities and examples of accessi
 
 ## Cognitive Accessibility in W3C Standards
 
-Existing and developing standards from the W3C Web Accessibility Initiative (WAI) address many aspects of cognitive accessibility. For example, Web Content Accessibility Guidelines ([WCAG](/standards-guidelines/wcag/)) includes requirements that address cognitive accessibility. The requirements (called “success criteria”) are in these and other guidelines:
+Existing and developing standards from the W3C Web Accessibility Initiative (WAI) address many aspects of cognitive accessibility. For example, Web Content Accessibility Guidelines ([WCAG](/standards-guidelines/wcag/)) includes requirements that address cognitive accessibility. The requirements (called "success criteria") are in these and other guidelines:
 
 * [Guideline 1.3 Adaptable](https://www.w3.org/WAI/WCAG22/Understanding/adaptable): Create content that can be presented in different ways (for example simpler layout) without losing information or structure.
 * [Guideline 1.4 Distinguishable](https://www.w3.org/WAI/WCAG22/Understanding/distinguishable): Make it easier for users to see and hear content including separating foreground from background.
@@ -107,7 +107,7 @@ We encourage you to follow the guidance to meet more user needs. The accessibili
 * how it helps when applied
 * examples
 
-[Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) (“Content Usable”) is a much longer document. It is an informative Working Group Note (not a W3C standard). It includes:
+[Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) ("Content Usable") is a much longer document. It is an informative Working Group Note (not a W3C standard). It includes:
 * aims and objectives for usable content
 * design patterns (ways) to make content usable _(these are the same as in [[Cognitive Accessibility Guidance]](/WCAG2/supplemental/#cognitiveaccessibilityguidance) linked above)_
 * including users in design and testing activities
@@ -126,7 +126,7 @@ Current work on cognitive accessibility at W3C WAI is mostly focused in the foll
 
 To get notices of opportunities for review and comment on WAI documents, see [[Get WAI News]](/news/subscribe/).
 
-Opportunities for contributing to cognitive accessibility and other WAI work are introduced in [[Participating in WAI]](/about/participating/).
+Opportunities for contributing to cognitive accessibility and other WAI work are introduced in <a href="/wai-website/about/participating/">Participating in WAI</a>.
 
 If you would like to be more involved in the Task Force work, please send information about your interests and time availability:
 

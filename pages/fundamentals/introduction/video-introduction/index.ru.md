@@ -213,8 +213,17 @@ w3.org/WAI</td>
 Для получения переводов расшифровки в отдельном окне:
 
 1. Выберите «Show transcript».<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' alt="">
-2. Используйте раскрывающийся список «Language» для выбора субтитров.<br><br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="">
+2. Используйте раскрывающийся список «Language» для выбора субтитков.<br><br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="">
 
 ### Перевести на другие языки
 
 Мы приветствуем дополнительные переводы. Если вы переводите [файл VTT](https://www.w3.org/WAI/wai-videos/video-introduction/video-introduction.en.vtt), отправьте его по адресу <public-wai-translations@w3.org>. Если вы хотите перевести всю эту веб-страницу или другие, см. [Перевод ресурсов WAI](/about/translating/).
+
+<style>
+.langlist > li > a {
+  display: inline-block;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 4px 8px;
+}
+</style>

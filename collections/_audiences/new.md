@@ -11,7 +11,7 @@ permalink: /roles/new/
 ref: /roles/new/
 ---
 
-To get started learning about digital accessibility, **read the [Introduction to Web Accessibility](/fundamentals/accessibility-intro/)**.
+To get started learning about digital accessibility, **read the <u>[Introduction to Web Accessibility](/fundamentals/accessibility-intro/)</u>**.
 
 That page introduces:
 * Accessibility in context
@@ -26,6 +26,6 @@ It also provides pointers to additional information on a range of topics includi
 * The business case for digital accessibility
 * W3C accessibility standards overview
 * Tips for getting started on web accessibility
-* [Video Introduction to Web Accessibility and W3C Standards](/fundamentals/accessibility-intro/), a 4-minute video with descriptive transcript and subtitles in over 20 languages
+* <u>[Video Introduction to Web Accessibility and W3C Standards](/fundamentals/accessibility-intro/)</u>, a 4-minute video with descriptive transcript and subtitles in over 20 languages
 
-The **[Digital Accessibility Foundations - Free Online Course](/courses/foundations-course/)** page introduces a self-paced course from W3C WAI for developers, designers, ux, writers, managers, advocates. It is designed **for technical and non-technical learners**, including students, instructors, professionals, and people with disabilities. The course is free, with optional certificate.
+The **<u>[Digital Accessibility Foundations - Free Online Course](/courses/foundations-course/)</u>** page introduces a self-paced course from W3C WAI for developers, designers, ux, writers, managers, advocates. It is designed **for technical and non-technical learners**, including students, instructors, professionals, and people with disabilities. The course is free, with optional certificate.

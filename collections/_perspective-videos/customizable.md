@@ -95,7 +95,7 @@ Learn more {#resources}
     -   [Multi-Column Text Reflow](https://www.w3.org/TR/UAAG20/#sc_1813)
     -   [Linearize Content](https://www.w3.org/TR/UAAG20/#sc_1815)
 -   **User Needs:**
-    -   [Accessibility Requirements for People with Low Vision](https://www.w3.org/TR/low-vision-needs/)
+    -   <a lang="en" href="https://www.w3.org/TR/low-vision-needs/" class="page-link"><span>Accessibility Requirements for People with Low Vision</span></a>
         
 ## Text Transcript with Description of Visuals {#transcript}
 <table>
@@ -143,5 +143,3 @@ Learn more {#resources}
     </tr>
   </tbody>
 </table>
-        
-

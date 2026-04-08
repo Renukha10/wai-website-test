@@ -2,7 +2,7 @@
 # Translation instructions are after the "#" character in this first section. They are comments that do not show up in the web page. You do not need to translate the instructions after "#".
 # In this first section, do not translate the words before a colon. For example, do not translate "title:". Do translate the text after "title:"
 
-title: "Principes fondamentaux de l’accessibilité – Vue d’ensemble"
+title: "Principes fondamentaux de l'accessibilité – Vue d'ensemble"
 nav_title: "Vue d'ensemble"
 lang: fr
 last_updated: 2023-08-30  # Keep the date of the English version
@@ -30,20 +30,25 @@ feedbackmail: wai@w3.org
 # Translate the other words below, including "Date:" and "Editor:"
 # Translate the Working Group and projects names. Leave the Working Group and projects acronyms in English.
 footer: >
-  <p><strong>Rédactrice :</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
+  <p><strong>Rédactrice :</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
   <p>Développé par le Groupe de travail Éducation et Promotion (<a href="https://www.w3.org/WAI/EO/">EOWG</a>).</p>
+
+custom_css: |
+  a.page-link {
+    text-decoration: underline;
+  }
 ---
 
-Les ressources suivantes fournissent des informations pour **débuter en accessibilité** :
+Les ressources suivantes fournissent des informations pour **débuter en accessibilité** :
 
 [[Introduction à l'accessibilité du Web]](/fundamentals/accessibility-intro/)
-: Présente l'accessibilité du Web et renvoie à des ressources supplémentaires. Informe notamment sur l'accessibilité dans son contexte ; pourquoi l'accessibilité est importante pour les particuliers, les entreprises et la société ; rendre les technologies numériques accessibles ; évaluer l'accessibilité ; et inclut des exemples élémentaires.
-- [Vidéo : Introduction à l'accessibilité du Web et aux standards du W3C](/videos/standards-and-benefits/) 4 minutes {% include image.html src="video.svg" alt="" class="icon" %}.
+: Présente l'accessibilité du Web et renvoie à des ressources supplémentaires. Informe notamment sur l'accessibilité dans son contexte ; pourquoi l'accessibilité est importante pour les particuliers, les entreprises et la société ; rendre les technologies numériques accessibles ; évaluer l'accessibilité ; et inclut des exemples élémentaires.
+- [Vidéo : Introduction à l'accessibilité du Web et aux standards du W3C](/videos/standards-and-benefits/) 4 minutes {% include image.html src="video.svg" alt="" class="icon" %}.
 
 
 [[L'accessibilité, ça concerne des personnes réelles]](/people/)
-: Explique l'aspect humain de l'accessibilité et le rôle de l'accessibilité dans la diversité, l'équité et l'inclusion (DEI). Renvoie aux ressources suivantes :
-- [L'accessibilité Web illustrée : explorez ses effets et ses bénéfices pour tous](/perspective-videos/) &ndash; vidéos qui montrent que l'accessibilité Web est essentielle pour les personnes en situation de handicap et utile à tous. Dix vidéos d'1 minute, et une compilation de 7 minutes. {% include image.html src="video.svg" alt="" class="icon" %}
+: Explique l'aspect humain de l'accessibilité et le rôle de l'accessibilité dans la diversité, l'équité et l'inclusion (DEI). Renvoie aux ressources suivantes :
+- [L'accessibilité Web illustrée : explorez ses effets et ses bénéfices pour tous](/perspective-videos/) &ndash; vidéos qui montrent que l'accessibilité Web est essentielle pour les personnes en situation de handicap et utile à tous. Dix vidéos d'1 minute, et une compilation de 7 minutes. {% include image.html src="video.svg" alt="" class="icon" %}
 - [[Comment les personnes handicapées utilisent le Web]](/people-use-web/)<!-- , [Videos of How People with Disabilities Use the Web](/people-use-web/) Eighteen 2+minute videos, and 3 compliations {% include image.html src="video.svg" alt="" class="icon" %} -->
 - [Les personnes âgées et l'accessibilité du Web](/older-users/)
 - [[Accessibilité, utilisabilité et inclusion]](/fundamentals/accessibility-usability-inclusion/)
@@ -54,11 +59,11 @@ Les ressources suivantes fournissent des informations pour **débuter en accessi
 [[Principes d'accessibilité]](/fundamentals/accessibility-principles/)
 : Une courte introduction aux exigences d'accessibilité pour les sites Web, les applications, les navigateurs et d'autres outils. Elle est organisée de manière similaire aux standards d'accessibilité de WAI et constitue une transition utile vers les standards. Lisez cette page avant de lire les standards/règles.
 
-Recherche :
+Recherche :
 : - [[Exigences des utilisateurs pour l'accessibilité]](/research/user-requirements/) - Documentation de la recherche sur les besoins des utilisateurs dans des environnements virtuels ou immersifs (<abbr lang="en" title="eXtended Reality">XR</abbr>), la communication en temps réel (<abbr lang="en" title="Real-time communication">RTC</abbr>), les interfaces en langage naturel, le multimédia, la basse vision, l'accessibilité cognitive, et plus encore.
 - [[Symposium de recherche 2023 sur l'intelligence artificielle (IA) et l'accessibilité]](/research/ai2023/) - Synthèses, transcriptions et vidéos du symposium international explorant les impacts positifs et négatifs de l'intelligence artificielle (IA) dans l'accessibilité numérique.
 
-Cours sur l'accessibilité numérique :
+Cours sur l'accessibilité numérique :
 : - [[Fondations de l'accessibilité numérique – Cours en ligne gratuit]](/fundamentals/foundations-course/) - Présente un cours créé par W3C WAI pour les développeurs, les designers, les UX, les rédacteurs, les responsables et les promoteurs, qui peut être suivi à son propre rythme. **Conçu pour des apprenants techniques et non-techniques**, notamment les étudiants, les instructeurs, les professionnels et les personnes en situation de handicap. Le cours est gratuit, avec une option payante pour obtenir un certificat.
 - [[Liste de cours d'éducation, de formation et de certification sur l'accessibilité numérique]](/courses/list/) - Liste des courses de différents fournisseurs.
 

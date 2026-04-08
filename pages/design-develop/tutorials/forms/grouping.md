@@ -152,7 +152,7 @@ In the example below, three checkboxes are part of an opt-in function for receiv
 ### Related fields
 {:.ex.inap}
 
-This example shows form fields to enter shipping and billing addresses. As the labels in both groups have the same text, the `fieldset` element also helps to distinguish the form fields by their groups. In case the `<legend>` is not read by screen readers (see note below), labels for the first form control in each group should include the group’s name. This name can be hidden visually.
+This example shows form fields to enter shipping and billing addresses. As the labels in both groups have the same text, the `fieldset` element also helps to distinguish the form fields by their groups. In case the `<legend>` is not read by screen readers (see note below), labels for the first form control in each group should include the group's name. This name can be hidden visually.
 
 {::nomarkdown}
 {% include box.html type="start" title="Example" class="example" %}
@@ -383,7 +383,7 @@ For `select` elements with groups of options, the `optgroup` element can be used
 				<option value="8.03.3">Lecture 03: Forced Oscillations with Damping</option>
 			</optgroup>
 		</select>
-		<input class="button" type="submit" value="▶ Play">
+		<button class="button" type="submit">▶ Play</button>
 	</fieldset>
 </form>
 

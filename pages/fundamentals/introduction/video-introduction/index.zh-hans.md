@@ -59,7 +59,7 @@ footer: >
 
 本视频不包含音频描述，因为视频只支持音频，不提供额外的信息。在这种情况下，对大多数人来说，包括那些看不到图像的人来说，音频描述与其说是有用，不如说是会让人分心。下面的文字说明包含了对辅助视觉效果的描述。
 
-如果您想要带有音频描述的视频示例，请参见[网页无障碍愿景 - 音频描述 (YouTube播放列表)](https://www.youtube.com/watch?v=21yWr7evHTs&list=PLhDEeYUfW02Qo4r2KlzagxZxhYcZADee-). 或者您可以从 [网页无障碍愿景网页](/perspective-videos/)中选择一个视频，然后选择“{% include t.html t='Enable Audio Description' %}” (“<span lang='en'>Enable Audio Description</span>”)。
+如果您想要带有音频描述的视频示例，请参见[网页无障碍愿景 - 音频描述 (YouTube播放列表)](https://www.youtube.com/watch?v=21yWr7evHTs&list=PLhDEeYUfW02Qo4r2KlzagxZxhYcZADee-). 或者您可以从 [网页无障碍愿景网页](/perspective-videos/)中选择一个视频，然后选择"{% include t.html t='Enable Audio Description' %}" ("<span lang='en'>Enable Audio Description</span>")。
 {% comment %}# For translations: Do not translate the text in "{% include t.html t='Enable Audio Description' %}" (it will be automatically translated). After that code, please add this:
 ("<span lang='en'>Enable Audio Description</span>").
 (Background is here:  https://github.com/w3c/wai-video-standards-and-benefits/issues/42.)
@@ -100,8 +100,8 @@ footer: >
       <td>[Shadi正在讲话]</td>
     </tr>
     <tr>
-      <td>比如，一些不方便使用手臂的人，可以使用“嘴棒”去打字。</td>
-      <td>有人使用“嘴棒”打字</td>
+      <td>比如，一些不方便使用手臂的人，可以使用"嘴棒"去打字。</td>
+      <td>有人使用"嘴棒"打字</td>
     </tr>
     <tr>
       <td>或者有听力障碍的人，可以通过字幕去观看视频内容。</td>
@@ -205,15 +205,15 @@ w3.org/WAI</td>
 
 要获得视频底部字幕区域的翻译:
 
-1. 选择 <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom;" alt=""> <span lang="en">"Captions"</span>.
+1. 选择 <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom; min-width: 24px; min-height: 24px;" alt=""> <span lang="en">"Captions"</span>.
 
 2. 选择语言.
 
 要在单独的文本区域获得翻译:
 
-1. 选择 <span lang="en">"Show Transcript"</span>.<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' alt="">
+1. 选择 <span lang="en">"Show Transcript"</span>.<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' style="min-width: 24px; min-height: 24px;" alt="">
 
-2. 使用 <span lang="en">"Language"</span> 下拉菜单选择字幕。<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="">
+2. 使用 <span lang="en">"Language"</span> 下拉菜单选择字幕。<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' style="min-width: 24px; min-height: 24px;" alt="">
 
 ### 翻译成其他语言
 

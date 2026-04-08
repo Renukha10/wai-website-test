@@ -83,7 +83,7 @@ A common way to provide feedback is by using the main heading of the web page, u
 {% include box.html type="start" title="Note" class="simple notes" %}
 {:/}
 
-The primary purpose of the main heading is still to identify the web page that the user is currently on. When the user is sent back to the same web page because of an error, then a simple indication using the word “error” and possibly the number of errors is helpful.
+The primary purpose of the main heading is still to identify the web page that the user is currently on. When the user is sent back to the same web page because of an error, then a simple indication using the word "error" and possibly the number of errors is helpful.
 
 {::nomarkdown}
 {% include box.html type="end" %}
@@ -119,9 +119,9 @@ The `<title>` element of the web page can be useful to indicate successes and er
 
 A dialog is a common way to inform users of changes. It can be used if other means of informing the user prove to be easily missed. Dialogs are more obtrusive and distracting, which may be the desired effect.
 
-JavaScript provides a very basic alert dialog box that provides proper keyboard navigation and respects the user’s default settings, including font size, colors, and language. A custom dialog implementation has to match that functionality.
+JavaScript provides a very basic alert dialog box that provides proper keyboard navigation and respects the user's default settings, including font size, colors, and language. A custom dialog implementation has to match that functionality.
 
-The basic example below shows a pop-up that is displayed when the user activates the “save” button. A message is displayed in the dialog box, and the web page is disabled until the user selects “OK”.
+The basic example below shows a pop-up that is displayed when the user activates the "save" button. A message is displayed in the dialog box, and the web page is disabled until the user selects "OK".
 
 {::nomarkdown}
 {% include box.html type="start" title="Example" class="example" %}
@@ -246,7 +246,7 @@ Typically a combination of messages and visual cues are used to provide in-line 
 ### After submit
 {:.ap}
 
-The example below shows a form with two input fields. The first input field, “username”, is used to register a username. The second input field, “expiry date”, is used to provide a date for when the registration expires.
+The example below shows a form with two input fields. The first input field, "username", is used to register a username. The second input field, "expiry date", is used to provide a date for when the registration expires.
 
 When the form is submitted, the entries are checked, and feedback is provided to the user. Appropriate success and error messages are displayed for each input field to help the user complete the form.
 
@@ -478,7 +478,7 @@ document.getElementById('username').addEventListener('keyup', function(){
 {% include box.html type="start" title="Note" class="simple notes" %}
 {:/}
 
-The displayed message in this example is coded using a `<span>` element that has an `aria-live` attribute with the value `polite`. The contents of this so called “live region” are conveyed to screen readers and other assistive technology. The value “polite” de-emphasizes the importance of the message and does not cause screen readers to interrupt their current tasks to read aloud this message. Thus the message is only read once when the user stops typing rather than on every keystroke that the user makes.
+The displayed message in this example is coded using a `<span>` element that has an `aria-live` attribute with the value `polite`. The contents of this so called "live region" are conveyed to screen readers and other assistive technology. The value "polite" de-emphasizes the importance of the message and does not cause screen readers to interrupt their current tasks to read aloud this message. Thus the message is only read once when the user stops typing rather than on every keystroke that the user makes.
 
 {::nomarkdown}
 {% include box.html type="end" %}
@@ -487,7 +487,7 @@ The displayed message in this example is coded using a `<span>` element that has
 #### Scaled feedback
 {:.ex.inap}
 
-The example below illustrates a range of possible types of feedback in addition to success and error messages. In the example, the strength of the password is checked as it is typed by the user. The feedback indicates a scale of how strong the password is. The feedback is indicated using several cues, including color coding, a barometer, and label “Weak”, “Okay”, and “Strong”, as well as the time that would be needed to crack the password.
+The example below illustrates a range of possible types of feedback in addition to success and error messages. In the example, the strength of the password is checked as it is typed by the user. The feedback indicates a scale of how strong the password is. The feedback is indicated using several cues, including color coding, a barometer, and label "Weak", "Okay", and "Strong", as well as the time that would be needed to crack the password.
 
 {::nomarkdown}
 {% include box.html type="start" title="Note" class="simple notes" %}
@@ -581,7 +581,7 @@ In the example below, the user is expected to provide an expiry date. The input 
 	<div>
 		<label for="expire5"><strong></strong> Expiry date:</label>
 		<input type="text" name="expire" id="expire5" value="03.2015" aria-describedby="expDesc3">
-		<span id="expDesc3" aria-live="assertive"></span>
+		<span id="expDesc3" aria-live="polite"></span>
 	</div>
 </form>
 
@@ -630,7 +630,7 @@ for (var i = inputs.length - 1; i >= 0; i--) {
 <div>
 	<label for="expire"><strong></strong> Expiry date:</label>
 	<input type="text" name="expire" id="expire" value="03.2015" aria-describedby="expDesc3">
-	<span id="expDesc3" aria-live="assertive"></span>
+	<span id="expDesc3" aria-live="polite"></span>
 </div>
 ~~~
 {::nomarkdown}
@@ -641,7 +641,7 @@ for (var i = inputs.length - 1; i >= 0; i--) {
 {% include box.html type="start" title="Note" class="simple notes" %}
 {:/}
 
-The displayed message in this example is coded using a `<span>` element that has an `aria-live` attribute with the value `assertive`. The contents of this so called “live region” is conveyed to screen readers and other assistive technology. The value “assertive” emphasizes the importance of the message and causes screen readers to interrupt their current tasks to read aloud this message. Thus the message is read aloud before the next element that received the focus is announced to the user.
+The displayed message in this example is coded using a `<span>` element that has an `aria-live` attribute with the value `polite`. The contents of this so called "live region" is conveyed to screen readers and other assistive technology. The value "polite" de-emphasizes the importance of the message and does not cause screen readers to interrupt their current tasks to read aloud this message. Thus the message is read aloud before the next element that received the focus is announced to the user.
 
 {::nomarkdown}
 {% include box.html type="end" %}

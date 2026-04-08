@@ -11,8 +11,8 @@ permalink: /news/subscribe/
 
 To receive updates about WAI publications, draft documents for review and other accessibility-related news, subscribe to the WAI Announcements List:
 
-- To **subscribe**, send an email with the subject line &ldquo;Subscribe&rdquo;  to [public-wai-announce-request@w3.org](mailto:public-wai-announce-request@w3.org?subject=subscribe).
-- To **unsubscribe**, send an email with the subject line &ldquo;Unsubscribe&rdquo;  to [public-wai-announce-request@w3.org](mailto:public-wai-announce-request@w3.org?subject=unsubscribe).
+- To **subscribe**, send an email with the subject line &ldquo;Subscribe&rdquo;  to [public-wai-announce-request@w3.org (subscribe)](mailto:public-wai-announce-request@w3.org?subject=subscribe).
+- To **unsubscribe**, send an email with the subject line &ldquo;Unsubscribe&rdquo;  to [public-wai-announce-request@w3.org (unsubscribe)](mailto:public-wai-announce-request@w3.org?subject=unsubscribe).
 
 
 We usually send 1 to 3 short emails each month.

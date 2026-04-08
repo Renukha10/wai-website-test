@@ -52,15 +52,25 @@ Aksesibilitas web sangat penting bagi penyandang disabilitas dan bermanfaat bagi
 ## Perspectives Videos
 
 - [![]({{ "/content-images/perspective-videos/thumbnails/keyboard.jpg" | relative_url }})<br>Kompatibilitas dengan Kibor]({{ "/perspective-videos/keyboard/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/contrast.jpg" | relative_url }})<br>Warna dengan Kontras yang Baik]({{ "/perspective-videos/contrast/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/layout.jpg" | relative_url }})<br>Tata Letak dan Desain yang Jelas]({{ "/perspective-videos/layout/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/speech.jpg" | relative_url }})<br>Teks-ke-Ucapan]({{ "/perspective-videos/speech/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/controls.jpg" | relative_url }})<br>Tautan, Tombol, dan Kontrol yang Besar]({{ "/perspective-videos/controls/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/captions.jpg" | relative_url }})<br>Takarir Video]({{ "/perspective-videos/captions/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/customizable.jpg" | relative_url }})<br>Teks yang Dapat Disesuaikan]({{ "/perspective-videos/customizable/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/voice.jpg" | relative_url }})<br>Pengenalan Ucapan]({{ "/perspective-videos/voice/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/understandable.jpg" | relative_url }})<br>Konten yang Dapat Dimengerti]({{ "/perspective-videos/understandable/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 - [![]({{ "/content-images/perspective-videos/thumbnails/notifications.jpg" | relative_url }})<br>Notifikasi dan Umpan Balik]({{ "/perspective-videos/notifications/id" | relative_url }})
+{: style="min-height: 24px; display: flex; align-items: center;" }
 {:.two.columns.linklist}
 
 **Kompilasi semua 10 video (7:36 menit): [kompilasi di YouTube {% include icon.html name="external-link" label="Tautan Eksternal" %}](https://www.youtube.com/watch?v=3f31oufqFSM)**, [kompilasi di server W3C (format berkas: MP4, ukuran berkas: 73MB) {% include icon.html name="external-link" label="Tautan Eksternal" %}](https://media.w3.org/wai/perspective-videos/compilation.mp4), [berkas subtitel (SRT) {% include icon.html name="external-link" label="Tautan Eksternal" %}](https://media.w3.org/wai/perspective-videos/compilation.srt)

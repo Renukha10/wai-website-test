@@ -66,14 +66,14 @@ Los estándares W3C y las Notas de los Grupos de Trabajo que se mencionan abajo 
 
 En los [[componentes esenciales de la accesibilidad web]](/fundamentals/components/) se puede ver que la accesibilidad depende de varios componentes de desarrollo web que interactúan juntos y cómo se aplican las pautas de WAI (WCAG, ATAG, UAAG).
 
-### Pautas de accesibilidad para el contenido web (WCAG) 2 {#wcag2}
+### Estándares/<wbr>Pautas de accesibilidad para el contenido web (WCAG) 2 {#wcag2}
 
-Por “contenido” web se hace referencia, generalmente, a la información que se puede encontrar en una página o aplicación web, lo cual incluye:
+Por "contenido" web se hace referencia, generalmente, a la información que se puede encontrar en una página o aplicación web, lo cual incluye:
  
 * información natural como textos, imágenes y sonidos.
 * código o marcado que define la estructura, la presentación, etc.
  
-Las pautas WCAG se aplican al contenido dinámico, multimedia, “móvil”, etc. También se pueden aplicar a tecnologías de la información y la comunicación (TIC) no relacionadas con la web, como se explica en [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/).
+Las pautas WCAG se aplican al contenido dinámico, multimedia, "móvil", etc. También se pueden aplicar a tecnologías de la información y la comunicación (TIC) no relacionadas con la web, como se explica en [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/).
 
 Información sobre las pautas WCAG 2:
 
@@ -85,9 +85,9 @@ Información sobre las pautas WCAG 2:
 - [Estándar WCAG 2.1](https://www.w3.org/TR/WCAG21/), [[Novedades en WCAG 2.1]](/standards-guidelines/wcag/new-in-21/)
 - [Estándar WCAG 2.0](https://www.w3.org/TR/WCAG20/)
 
-### Pautas de accesibilidad para las herramientas de creación de contenido (ATAG) {#atag}
+### Estándares/<wbr>Pautas de accesibilidad para las herramientas de creación de contenido (ATAG) {#atag}
 
-Las herramientas de creación de contenido son programas o servicios que los “autores” (desarrolladores web, diseñadores, redactores, etc) utilizan para producir contenido web. Por ejemplo: editores de HTML, sistemas de gestión de contenidos (CMS) y sitios web que permiten a los usuarios añadir contenido tales como blogs y redes sociales. Los documentos ATAG explican cómo:
+Las herramientas de creación de contenido son programas o servicios que los "autores" (desarrolladores web, diseñadores, redactores, etc) utilizan para producir contenido web. Por ejemplo: editores de HTML, sistemas de gestión de contenidos (CMS) y sitios web que permiten a los usuarios añadir contenido tales como blogs y redes sociales. Los documentos ATAG explican cómo:
 
 * hacer que las herramientas de creación de contenido sean accesibles en sí mismas, de forma que las personas con discapacidad puedan crear contenido web, y
 * ayudar a los autores a crear contenido web más accesible.
@@ -97,7 +97,7 @@ Información sobre las pautas ATAG:
 - [[ATAG de un vistazo]](/standards-guidelines/atag/glance/)
 - [Estándar ATAG 2.0](https://www.w3.org/TR/ATAG/)
 
-### Pautas de accesibilidad para el agente de usuario (UAAG) {#uaag}
+### Estándares/<wbr>Pautas de accesibilidad para el agente de usuario (UAAG) {#uaag}
 
 Los agentes de usuario son navegadores, extensiones de los navegadores, reproductores multimedia, lectores y otras aplicaciones que presentan contenido web.
 
@@ -105,7 +105,7 @@ Información sobre las pautas UAAG:
 - [[Resumen de UAAG]](/standards-guidelines/uaag/)
 - [Nota sobre UAAG 2.0](https://www.w3.org/TR/UAAG20/)
 
-### Borrador de las pautas de accesibilidad del W3C (WCAG) 3 {#wcag3}
+### Borrador de las Estándares/<wbr>Pautas de accesibilidad del W3C (WCAG) 3 {#wcag3}
 
 Las pautas WCAG 3 se encuentran en un borrador inicial que se convertirá en un estándar W3C. WCAG 3 afecta al contenido web, aplicaciones, herramientas, publicaciones y tecnologías emergentes en la web.
 

@@ -28,7 +28,7 @@ image: /content-images/wai-tutorials/images/social.png
 acknowledgements: /tutorials/acknowledgements/
 
 footer: >
-   <p><strong>Editor:</strong> Eric Eggert, Shadi Abou-Zahra. Editor pembaruan: Brian Elton. Kontributor: Shawn Lawton Henry, Anna Belle Leiserson, Sharron Rush, Bim Egan, <a href="https://www.w3.org/groups/wg/ag/participants">peserta AG WG</a>, <a href="https://www.w3.org/groups/wg/eowg/participants">peserta EOWG</a>. ACKNOWLEDGEMENTS.</p>
+   <p><strong>Editor:</strong> Eric Eggert, Shadi Abou-Zahra. Editor pembaruan: Brian Elton. Kontributor: Shawn Lawton Henry, Anna Belle Leiserson, Sharron Rush, Bim Egan, <a href="https://www.w3.org/groups/wg/ag/participants">peserta Kelompok Kerja Aksesibilitas</a>, <a href="https://www.w3.org/groups/wg/eowg/participants">peserta EOWG</a>. ACKNOWLEDGEMENTS.</p>
    <p>Dikembangkan oleh Kelompok Developed by the Kelompok Kerja Edukasi dan Pendampingan (<a href="https://www.w3.org/groups/wg/eowg">EOWG</a>). Dikembangkan dengan dukungan dari <a href="https://www.w3.org/WAI/ACT/">proyek WAI-ACT</a>, didanai bersama oleh Program <abbr title="Teknologi Masyarakat Informasi">IST</abbr> Komisi Eropa.</p>
 ---
 

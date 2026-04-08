@@ -71,7 +71,7 @@ Enlaces rápidos a recursos:
 
 Las Pautas de Accesibilidad para el Contenido Web (WCAG) 2 se desarrollan a través del [proceso del W3C](/standards-guidelines/w3c-process/) en cooperación con personas y organizaciones de todo el mundo, con el fin de ofrecer un estándar único y compartido que satisfaga las necesidades de personas, organizaciones y gobiernos a nivel internacional.
 
-Los documentos de las WCAG explican cómo hacer el contenido web más accesible para las personas con discapacidad. Por “contenido” web se hace referencia, generalmente, a la información que se puede encontrar en una página o aplicación web, lo cual incluye:
+Los documentos de las WCAG explican cómo hacer el contenido web más accesible para las personas con discapacidad. Por "contenido" web se hace referencia, generalmente, a la información que se puede encontrar en una página o aplicación web, lo cual incluye:
 
 -   información natural como textos, imágenes y sonidos.
 -   código o marcado que define la estructura, la presentación, etc.
@@ -97,7 +97,7 @@ Para cada pauta existen *criterios de conformidad* que se pueden comprobar. Esto
 
 Los criterios determinan la "conformidad" con las WCAG. Es decir, que para cumplir con las WCAG, el contenido tiene que cumplir con los criterios. Puede encontrar más detalles en la [sección sobre la conformidad de las WCAG](https://www.w3.org/TR/WCAG22/#conformance).
 
-Para un resumen breve sobre las pautas WCAG 2, consulte **[["WCAG 2 de un vistazo"]](/standards-guidelines/wcag/glance/)**.
+Para un resumen breve sobre las pautas WCAG 2, consulte **[<u>WCAG 2 de un vistazo</u>](/standards-guidelines/wcag/glance/)**.
 
 ### Material de apoyo y orientación adicional {#supplement}
 
@@ -134,7 +134,7 @@ WCAG 2.0, WCAG 2.1 y WCAG 2.2 son estándares actuales. WCAG 2.2 no elimina ni d
 
 ## Traducciones
 
-Las traducciones autorizadas y no oficiales de WCAG 2 se enumeran en [["Traducciones de WCAG 2"]](/standards-guidelines/wcag/translations/).
+Las traducciones autorizadas y no oficiales de WCAG 2 se enumeran en [<u>Traducciones de WCAG 2</u>](/standards-guidelines/wcag/translations/).
 
 ## WCAG 2.0 es ISO/IEC 40500 {#iso}
 
@@ -152,13 +152,13 @@ Los documentos técnicos de las WCAG son desarrollados por el Grupo de Trabajo d
 
 La WAI actualiza periódicamente Técnicas para las WCAG 2 y Comprender las WCAG 2. Los [comentarios](/standards-guidelines/wcag/commenting/) y la [presentación de nuevas técnicas](https://www.w3.org/WAI/GL/WCAG20/TECHS-SUBMIT/) son bienvenidos.
 
-Las oportunidades para contribuir a las WCAG y otros trabajos de la WAI se explican en [["Participando en WAI"]](/about/participating/).
+Las oportunidades para contribuir a las WCAG y otros trabajos de la WAI se explican en [<u>Participando en WAI</u>](/about/participating/).
 
 ## WCAG 3 y más información {#more}
 
-Las WCAG forman parte de una serie de pautas de accesibilidad, que incluye las Pautas de Accesibilidad para las Herramientas de Creación de Contenido (ATAG) y las Pautas de Accesibilidad para el Agente de Usuario (UAAG). En los [[componentes esenciales de la accesibilidad web]](/fundamentals/components/) se explica la relación entre estas pautas diferentes.
+Las WCAG forman parte de una serie de pautas de accesibilidad, que incluye las Pautas de Accesibilidad para las Herramientas de Creación de Contenido (ATAG) y las Pautas de Accesibilidad para el Agente de Usuario (UAAG). En los [<u>componentes esenciales de la accesibilidad web</u>](/fundamentals/components/) se explica la relación entre estas pautas diferentes.
 
-Consulte las [[preguntas frecuentes sobre WCAG 2]](/standards-guidelines/wcag/faq/) para obtener más información sobre:
+Consulte las [<u>preguntas frecuentes sobre WCAG 2</u>](/standards-guidelines/wcag/faq/) para obtener más información sobre:
 
 -   **La cobertura de las WCAG 2 para la [accesibilidad móvil](/standards-guidelines/wcag/faq/#mobile)**
 -   **La aplicación de WCAG 2 en [documentos y programas](/standards-guidelines/wcag/faq/#wcag2ict)**

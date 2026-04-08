@@ -167,4 +167,13 @@ ARIA 정보:
 
 - [W3C 프로세스에서 WAI가 접근성 지침을 개발하는 방법 : 이정표와 **기여할 기회**](/standards-guidelines/w3c-process/)
 
+{::nomarkdown}
+<style>
+.langlist > li > a {
+  padding: 4px 8px;
+  display: inline-block;
+}
+</style>
+{:/}
+
 ![다른 요소에 대한 지침들을 보여주는 삽화. 자세한 설명은 다음 링크 참고 : https://www.w3.org/WAI/intro/components-desc.html#guide]({{ "/content-images/components/specs.png" | relative_url }})

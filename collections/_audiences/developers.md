@@ -60,10 +60,10 @@ This page provides a starting point for information that is particularly relevan
 ## Get Specific Guidance
 
 * [ARIA Authoring Practices Guide (APG)](https://www.w3.org/WAI/ARIA/apg/)
-* [Mobile Accessibility at W3C](/standards-guidelines/mobile/)
-* [Cognitive Accessibility at W3C](/cognitive/)
-* [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](/older-users/)
-* [Making Audio and Video Media Accessible](/media/av/)
+* [Mobile Accessibility at W3C](/standards-guidelines/mobile/){:.large-link}
+* [Cognitive Accessibility at W3C](/cognitive/){:.large-link}
+* [Older Users and Web Accessibility: Meeting the Needs of Ageing Web Users](/older-users/){:.large-link}
+* [Making Audio and Video Media Accessible](/media/av/){:.large-link}
 
 ## Take a Free Course
 

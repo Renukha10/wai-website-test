@@ -48,7 +48,7 @@ Making the web accessible benefits individuals, businesses, and society. Interna
 -   TOC is created automatically.
 {:toc}
 
-<span class="box-h box-h-simple box-h-full">Related Resource</span><br>
+<h2 class="box-h box-h-simple box-h-full">Related Resource</h2><br>
 {% include video-link.html title="Video Introduction to Web Accessibility and W3C Standards <em>(4 minutes)</em>" href="https://www.w3.org/WAI/videos/standards-and-benefits/" src="/content-images/intro-accessibility/video-still-accessibility-intro-16-9.jpg" %}
 
 {::nomarkdown}
@@ -140,7 +140,7 @@ Web accessibility is **required by law** in many situations.
 
 Web accessibility depends on several components working together, including web technologies, web browsers and other \"user agents\", authoring tools, and websites.
 
-The W3C Web Accessibility Initiative ([WAI](/about/participating/)) develops technical specifications, guidelines, techniques, and supporting resources that describe accessibility solutions. These are considered international standards for web accessibility; for example, <abbr title="Web Content Accessibility Guidelines (WCAG)">WCAG</abbr> 2.2 is also an <abbr title="International Organization for Standardization">ISO</abbr> standard: ISO/<abbr title="International Electrotechnical Commission">IEC</abbr> 40500.
+The W3C Web Accessibility Initiative ([WAI](/about/participating/)) develops technical specifications, guidelines, techniques, and supporting resources that describe accessibility solutions. These are considered international standards for web accessibility; for example, <abbr title="Web Content Accessibility Guidelines (WCAG)">WCAG</abbr> 2.2 is also an <abbr title="International Organization for Standardization">ISO</abbr> standard: ISO/<abbr title="International Electrotechnical Commission">IEC</abbr> 40500.
 
 {::nomarkdown}
 {% include box.html type="start" h="3" title="More Info on Making the Web Accessible" class="simple aside" %}

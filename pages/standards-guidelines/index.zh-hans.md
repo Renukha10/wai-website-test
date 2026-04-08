@@ -71,12 +71,12 @@ footer: >
 
 ### Web内容无障碍指南（WCAG）2 {#wcag2}
 
-Web “内容”通常是指网页或 Web 应用程序里的信息，包括：
+Web "内容"通常是指网页或 Web 应用程序里的信息，包括：
 
 * 自然信息，如文字、图像和声音
 * 定义结构和页面显示的代码或标记，等等
 
-WCAG 可应用在动态内容、多媒体、“移动端”等，也可以应用在非网络信息和通信技术（ICT），如 [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/) 中所述。
+WCAG 可应用在动态内容、多媒体、"移动端"等，也可以应用在非网络信息和通信技术（ICT），如 [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/) 中所述。
 
 WCAG 2 信息：
 - [WCAG 概述](/standards-guidelines/wcag/)
@@ -90,7 +90,7 @@ WCAG 2 信息：
 
 ### 创作工具无障碍指南（ATAG） {#atag}
 
-创作工具是指“作者”（Web 开发人员、设计师、编辑等）用来制作 Web 内容的软件和服务。例如：HTML 编辑器、内容管理系统（CMS）以及允许用户添加内容的网站，诸如博客和社交网站。ATAG 文档解释了如何：
+创作工具是指"作者"（Web 开发人员、设计师、编辑等）用来制作 Web 内容的软件和服务。例如：HTML 编辑器、内容管理系统（CMS）以及允许用户添加内容的网站，诸如博客和社交网站。ATAG 文档解释了如何：
 * 让创作工具本身可访问，以便残障人士也可以创建 Web 内容，和
 * 帮助作者创建更易于访问的 Web 内容。
 
@@ -148,7 +148,7 @@ ARIA 信息：
 
 ### WAI-Adapt
 
-[[WAI-Adapt概述]](/adapt/) &mdash; WAI-Adapt涉及定制（或者“个性化”）用户体验以满足个人用户的需求和偏好。内容作者可以使用WAI-Adapt标准来提供默认设计，并以最少的工作实现用户适应性调整。
+[[WAI-Adapt概述]](/adapt/) &mdash; WAI-Adapt涉及定制（或者"个性化"）用户体验以满足个人用户的需求和偏好。内容作者可以使用WAI-Adapt标准来提供默认设计，并以最少的工作实现用户适应性调整。
 
 ### 发音
 
@@ -162,7 +162,7 @@ ARIA 信息：
 
 ## 其它信息 {#moreinfo}
 
-- [所有和 W3C 无障碍相关的标准（“W3C建议”）和工作组说明](https://www.w3.org/TR/?tag=accessibility)
+- [所有和 W3C 无障碍相关的标准（"W3C建议"）和工作组说明](https://www.w3.org/TR/?tag=accessibility)
 
 - [[网站无障碍的法律和政策]](/policies/)列出了世界各国和地区的与网站可访问性相关的政府法律和政策。其中，很多都参考了 W3C 可访问性标准。
 
@@ -171,6 +171,8 @@ ARIA 信息：
 - [[参考和链接到 WAI 指南和技术文档]](/standards-guidelines/linking/)
 
 - [WAI 如何通过 W3C 流程制定无障碍指南：里程碑和**贡献的机会**](/standards-guidelines/w3c-process/)
+
+{: style="min-height: 24px; min-width: 24px;"}
 
 {% assign longdesc_url = "/fundamentals/components/examples/#guide" | relative_url %}
 {% include image.html src="components/specs.png" alt="插图显示了不同组件的指南" longdesc=longdesc_url %}

@@ -68,12 +68,12 @@ Následující standardy W3C a poznámky pracovní skupiny jsou pro přístupnos
 
 ### Pokyny pro zpřístupnění obsahu webu (WCAG) 2 {#wcag2}
 
-Webový „obsah“ obvykle označuje informace na webové stránce nebo v aplikaci včetně:
+Webový „obsah" obvykle označuje informace na webové stránce nebo v aplikaci včetně:
 
 * přirozených informací jako text, obrázky a zvuk
 * kódu nebo markupu (značek), které tvoří strukturu, prezentaci, atd.
 
-WCAG se vztahuje na dynamický obsah, multimédia, „mobilní aplikace“ atd. WCAG lze také aplikovat na jiné než webové informační a komunikační technologie (ICT), jak je popsáno v [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/).
+WCAG se vztahuje na dynamický obsah, multimédia, „mobilní aplikace" atd. WCAG lze také aplikovat na jiné než webové informační a komunikační technologie (ICT), jak je popsáno v [WCAG2ICT](/standards-guidelines/wcag/non-web-ict/).
 
 Informace o WCAG 2:
 - [Přehled WCAG](/standards-guidelines/wcag/)
@@ -87,7 +87,7 @@ Informace o WCAG 2:
 
 ### Pokyny pro zpřístupnění vývojových nástrojů (ATAG) {#atag}
 
-Vývojové nástroje jsou software a služby, které „autoři“ (vývojáři, designéři, spisovatelé, atd.) používají k tvorbě obsahu webu. Například editory HTML, systémy pro správu obsahu (CMS) a webové stránky, které umožňují uživatelům přidávat obsah, jako třeba blogy a sociální sítě. Dokumenty ATAG vysvětlují, jak:
+Vývojové nástroje jsou software a služby, které „autoři" (vývojáři, designéři, spisovatelé, atd.) používají k tvorbě obsahu webu. Například editory HTML, systémy pro správu obsahu (CMS) a webové stránky, které umožňují uživatelům přidávat obsah, jako třeba blogy a sociální sítě. Dokumenty ATAG vysvětlují, jak:
 * tvořit samotné vývojové nástroje přístupné tak, aby lidé se zdravotním postižením mohli vytvářet webový obsah a
 * pomoci autorům vytvářet lépe přístupný webový obsah.
 
@@ -158,7 +158,7 @@ Další zdroje související s hodnocením jsou v [[Přehledu hodnocení webové
 
 ## Další informace {#moreinfo}
 
-- [Seznam všech standardů W3C týkajících se přístupnosti („W3C Doporučení“) a poznámek pracovní skupiny](https://www.w3.org/TR/?tag=accessibility)
+- [Seznam všech standardů W3C týkajících se přístupnosti („W3C Doporučení") a poznámek pracovní skupiny](https://www.w3.org/TR/?tag=accessibility)
 
 - [[Zákony a zásady webové přístupnosti]](/policies/) uvádí vládní zákony a zásady, které se vztahují k webové přístupnosti v různých zemích a regionech světa. Mnoho z nich jsou reference na standardy W3C.
 

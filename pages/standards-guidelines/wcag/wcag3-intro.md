@@ -134,9 +134,9 @@ The name of WCAG 3 is different from WCAG 2:
 * WCAG **3** is W3C Accessibility Guidelines
 * WCAG **2** is Web Content Accessibility Guidelines
 
-“W3C Accessibility Guidelines (WCAG) 3.0” was chosen:
-* because of wide-spread familiarity with the “WCAG” acronym
-* to encompass the broader scope beyond “content”
+"W3C Accessibility Guidelines (WCAG) 3.0" was chosen:
+* because of wide-spread familiarity with the "WCAG" acronym
+* to encompass the broader scope beyond "content"
 
 ### Structure
 
@@ -153,7 +153,7 @@ The conformance model in WCAG 3 will be very different from WCAG 2. It is intend
 Developing and vetting the conformance model is a large portion of the work AG needs to complete over the next few years.
 
 Information on the draft conformance model is in:
-* Explainer section [Conformance approach](https://www.w3.org/TR/wcag-3.0-explainer/#conformance-models)
+* Explainer section [Conformance approach (models)](https://www.w3.org/TR/wcag-3.0-explainer/#conformance-models)
 * WCAG 3 Working Draft section [Conformance](https://www.w3.org/TR/wcag-3.0/#conformance)
 
 ## Development

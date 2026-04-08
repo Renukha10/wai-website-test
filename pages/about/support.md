@@ -34,7 +34,7 @@ W3C greatly appreciates the support WAI receives from stakeholders committed to 
 
 * **Grant** — For information on providing grants and other opportunities to support WAI, please contact [giving@w3.org](mailto:giving@w3.org?subject=Accessibility%20support).
 
-Participate — To learn how you can contribute to W3C accessibility work by reviewing drafts and other ways to get involved, see [[Participate in WAI]](/about/participating/).
+Participate — To learn how you can contribute to W3C accessibility work by reviewing drafts and other ways to get involved, see [[Participate in WAI]{text-decoration: underline}](/about/participating/).
 
 ## Current sponsors and funders
 

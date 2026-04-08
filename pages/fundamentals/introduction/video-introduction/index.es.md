@@ -36,7 +36,7 @@ footer: >
 
 Esta información del video está disponible:
 
-* **Como subtítulos en diferentes idiomas**. Vea [instrucciones para ver las traducciones](#traducciones) más abajo.
+* **Como subtítulos en diferentes idiomas**. Vea <a href="#traducciones">instrucciones para ver las traducciones</a> más abajo.
 * Como **[transcripción de texto con descripción de las imágenes](#transcript)**, más abajo.
 * [En YouTube](https://www.youtube.com/watch?v=20SHvU2PKsM)
 * En un servidor del W3C — [vídeo (formato del archivo: MP4, tamaño del archivo: 28MB)](http://media.w3.org/wai/accessibility-intro/intro.mp4), [Archivo de subtítulo en Castellano (VTT)](http://media.w3.org/wai/accessibility-intro/W3C_INTRO_SFHI.es.vtt), [listado de otros ficheros de idiomas](http://media.w3.org/wai/accessibility-intro/)
@@ -198,7 +198,7 @@ w3.org/WAI</td>
   </tbody>
 </table>
 
-## Traducciones {#translations}
+## Traducciones {#traducciones}
 
 Existen más traducciones de esta página web que están enlazadas en la parte superior.<br>Hay **más traducciones del vídeo únicamente**, que están disponibles como transcripciones y subtítulos.
 

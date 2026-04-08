@@ -54,7 +54,7 @@ Hacer la web accesible beneficia tanto a las personas, como a las empresas y a l
 -   TOC is created automatically.
 {:toc}
 
-<span class="box-h box-h-simple box-h-full">Recursos relacionados</span><br>
+<h3 class="box-h box-h-simple box-h-full">Recursos relacionados</h3><br>
 {% include video-link.html title="Video Introducción a la Accesibilidad Web y Estándares W3C <em>(4 minutos)</em>" href="https://www.w3.org/WAI/videos/standards-and-benefits/" src="/content-images/intro-accessibility/video-still-accessibility-intro-16-9.jpg" %}
 
 {::nomarkdown}
@@ -206,7 +206,7 @@ Existen herramientas que ayudan en la evaluación. Sin embargo, ninguna herramie
 
 {% include excol.html type="middle" %}
 
-### Alternativas textuales para imágenes
+### <u>Alternativas textuales para imágenes</u>
 
 ![Imagen de logotipo; Marcado HTML img alt='Web Accessibility Initiative logo'](https://www.w3.org/WAI/intro/alt-logo.png){:.right}
 
@@ -216,13 +216,13 @@ Si no se facilita texto alternativo para las imágenes, su información es inacc
 
 Cuando el equivalente textual es facilitado, la información está disponible para personas ciegas, además de para personas que desactivan las imágenes (por ejemplo, en áreas con ancho de banda limitado o de alto coste). También está disponible para tecnologías que no pueden ver imágenes, como por ejemplo los motores de búsqueda.
 
-### Entrada con teclado
+### <u>Entrada con teclado</u>
 
 ![Ratón tachado con una cruz](https://www.w3.org/WAI/intro/no-mouse.png){:.left width="67" height="45"}
 
 Algunas personas no pueden utilizar ratón, incluyendo muchas personas mayores con control de la motricidad limitado. Un sitio web accesible no depende del ratón; hace que [toda la funcionalidad esté disponible para el teclado](https://www.w3.org/WAI/WCAG22/Understanding/keyboard-accessible). Entonces, las personas con discoapacidad pueden utilizar [tecnologías de apoyo](/planning/involving-users/#at) que simulan el teclado, como por ejemplo la entrada por voz.
 
-### Transcripciones para audio
+### <u>Transcripciones para audio</u>
 
 [![ejemplo transcrito](https://www.w3.org/WAI/intro/transcript.png){:.right width="251" height="254"}](https://www.w3.org/WAI/highlights/200606wcag2interview.html)
 
@@ -248,4 +248,4 @@ Facilitar transcripciones es fácil y relativamente barato para los sitios web. 
 
 W3C WAI proporciona una amplia gama de recursos sobre diferentes aspectos de accesibilidad web [estándares](/standards-guidelines/), [formación](/teach-advocate/), [testing/evaluación](/test-evaluate/), [gestión de proyectos y políticas](/planning/). Le animamos a que explore este sitio web o consulte la lista de [recursos de la WAI](/resources/).
 
-**[[Fundamentos de accesibilidad digital - Curso en línea gratuito]](/courses/foundations-course/)** proporciona la base que necesita para hacer que su tecnología digital sea accesible.
+**[[<u>Fundamentos de accesibilidad digital - Curso en línea gratuito</u>]](/courses/foundations-course/)** proporciona la base que necesita para hacer que su tecnología digital sea accesible.

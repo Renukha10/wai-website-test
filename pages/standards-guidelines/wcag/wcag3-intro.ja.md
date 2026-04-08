@@ -192,3 +192,9 @@ WCAGの技術文書は、アクセシビリティ・ガイドライン・ワー�
 WCAG 3ワーキングドラフトに対するご意見をお待ちしております。フィードバックをいただくには、新しい[GitHub issues](https://github.com/w3c/wcag3/issues)を作成していただくのが最も良い方法です。または、public-agwg-comments@w3.org 宛てに電子メールをお送りください。
 
 WCAGやその他のWAIの作業に直接貢献する機会については、[[WAIへの参加]](/about/participating/)でご紹介しています。
+
+---
+
+{::nomarkdown}
+{% include_cached language-selector.html %}
+{:/}

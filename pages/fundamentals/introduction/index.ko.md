@@ -30,6 +30,14 @@ footer: >
   <p>2005년 2월 처음 발행됨.</p>
   <p><strong>편집자:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
   <p>교육과 활동관련 실무 그룹인 (<a href="https://www.w3.org/WAI/EO/">EOWG</a>)에 의해 제작되었습니다.</p>
+
+styles: |
+  .langlist > li > a {
+    display: inline-block;
+    min-height: 24px;
+    min-width: 24px;
+    padding: 2px 4px;
+  }
 ---
 
 

@@ -139,6 +139,6 @@ These accessibility guidelines are based on the fundamental technical specificat
 * [ARIA, the Accessible Rich Internet Applications](/standards-guidelines/aria/) Suite, which defines a way to make web applications more accessible to people with disabilities. It especially helps with dynamic content and advanced user interface controls developed with Ajax, HTML, JavaScript, and related technologies.
 
 {% assign longdesc_url = "/fundamentals/components/examples/#guide" | relative_url %}
-{% include image.html src="components/specs.png" alt="Illustration showing the guidelines for the different components" longdesc=longdesc_url %}
+{% include image.html src="components/specs.png" alt="Illustration showing guidelines for different components" longdesc=longdesc_url %}
 
 For more information, see [[W3C Accessibility Standards Overview]](/standards-guidelines/).

@@ -11,7 +11,7 @@ permalink: /fundamentals/accessibility-usability-inclusion/
 ref: /fundamentals/accessibility-usability-inclusion/
 
 footer: >
-  <p><strong>Editors:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>, <a href="https://www.w3.org/People/shadi/">Shadi Abou-Zahra</a>, and <a href="https://www.w3.org/People/kevin">Kevin White</a>. Contributors: Sharron Rush, and <a href="https://www.w3.org/WAI/EO/EOWG-members">EOWG Participants</a>.</p>
+  <p><strong>Editors:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>, <a href="https://www.w3.org/People/shadi/">Shadi Abou-Zahra</a>, and <a href="https://www.w3.org/People/kevin">Kevin White</a>. Contributors: Sharron Rush, and <a href="https://www.w3.org/WAI/EO/EOWG-members">EOWG Participants</a>.</p>
   <p>Developed by the Education and Outreach Working Group (<a href="http://www.w3.org/WAI/EO/">EOWG</a>). Previously developed with support of the <a href="/WAI/WAI-AGE/"><abbr>WAI-AGE</abbr> Project</a>.</p>
 ---
 
@@ -56,7 +56,7 @@ Accessibility includes:
 -   **Requirements that are technical and relate to the underlying code rather than to the visual appearance**. For example, they ensure that websites work well with assistive technologies. This includes screen readers that read aloud content, and screen magnifiers that enlarge content. Voice recognition software used to input text is another form of assistive technology.  These aspects are typically not a focus of usability research and practice.
 -   **Requirements that relate to user interaction and visual design**. Inadequate design can cause significant barriers for people with disabilities. That is why they are included. For example, understandable instructions and feedback for website forms and applications is good usability. They also help people with cognitive and learning disabilities. Without such requirements, some people with disabilities may be excluded from using the Web.
 
-There is a significant overlap between accessibility and usability. [ISO 9241-11 {% include_cached external.html %}](https://www.iso.org/iso/catalogue_detail.htm?csnumber=16883), defines usability as:
+There is a significant overlap between accessibility and usability. [ISO 9241-11 {% include_cached external.html %}](https://www.iso.org/iso/catalogue_detail.htm?csnumber=16883), defines usability as:
 
 > The "extent to which a product can be used by specified users to achieve specified goals effectively, efficiently and with satisfaction in a specified context of use".
 
@@ -70,7 +70,7 @@ But usability practice and research often does not consider the needs of people 
 ### Accessibility and Inclusion {#inclusive-design}
 
 Several accessibility requirements also benefit people and situations that are a focus of inclusive design. For example, [Web Accessibility
-Benefits People With and *Without* Disabilities](https://www.w3.org/WAI/bcase/soc#groups) describes accessibility benefits for:
+Benefits People With and *Without* Disabilities](https://www.w3.org/WAI/bcase/soc#groups) describes accessibility benefits for:
 
 -   people with low literacy or not fluent in the language,
 -   people with low bandwidth connections or using older technologies,
@@ -96,7 +96,7 @@ A key aspect is incorporating **real people** in design:
 
 -   Ensuring that everyone involved in web projects understands the basics of [how people with disabilities use the Web](/people-use-web/),
 -   [Involving users with disabilities](/planning/involving-users/) early and throughout the design process, and
--   [Involving users in evaluating web accessibility](/test-evaluate/involving-users/).
+-   [Involving users in evaluating web accessibility](/test-evaluate/involving-users/){:class="target-size-minimum"}.
 
 **Accessibility standards** also have an important role in accessible design. For example, understanding the basic [Accessibility Principles](/fundamentals/accessibility-principles/) and using them for developing and evaluating early prototypes helps the development team provide basic accessibility in the earliest stages.
 Addressing accessibility at later stages becomes increasingly difficult.
@@ -109,8 +109,7 @@ Conclusion
 
 Accessibility practitioners and researchers can incorporate usability techniques to improve 'usable accessibility'. User experience designers and researchers can incorporate accessibility to make their designs work better for more people in more situations. Addressing accessibility, usability, and inclusion together can more effectively lead to a more accessible, usable, and inclusive web for everyone. Resources to help are linked throughout this page.
 
-For more on this topic, see [The role of accessibility in a universal web {% include_cached external.html %}](https://dspace.mit.edu/handle/1721.1/88013), which:
+For more on this topic, see [The role of accessibility in a universal web {% include_cached external.html %}](https://dspace.mit.edu/handle/1721.1/88013), which:
 
 -   provides a more in-depth exploration of the importance and benefits of accessibility as a distinct discipline, and
 -   encourages increased communication and coordination between accessibility, usability, and inclusion research and practice.
-

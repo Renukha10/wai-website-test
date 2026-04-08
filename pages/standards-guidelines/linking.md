@@ -7,7 +7,7 @@ github:
   label: wai-linking-intro
 feedbackmail: wai@w3.org
 footer: >
-  <p><strong>Editor:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
+  <p><strong>Editor:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
   <p>Developed with input from the Education and Outreach Working Group (<a href="https://www.w3.org/WAI/EO/">EOWG</a>).</p>
 ---
 
@@ -133,6 +133,6 @@ While the standards listed above will not change once they are completed, most o
 
 ## Additional Information
 
-If you have additional questions, you can contact WAI directly at [wai@w3.org](mailto:wai@w3.org).
+If you have additional questions, you can contact WAI directly at <a href="mailto:wai@w3.org" aria-label="email wai@w3.org">wai@w3.org</a>.
 
 Related information is provided in [Version Management in W3C Technical Reports (W3C-member-only link)](https://www.w3.org/2005/05/tr-versions).

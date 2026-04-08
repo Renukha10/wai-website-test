@@ -64,8 +64,8 @@ Tvorba přístupného webu je prospěšná pro jednotlivce, podniky i společnos
 ## Přístupnost v souvislostech {#context}
 
 <blockquote class="pull">
-  <p>Síla webu je v jeho všeobecnosti.<br />
-    Přístup pro všechny nehledě na způsobilost je zásadním aspektem.</p>
+  <h3>Síla webu je v jeho všeobecnosti.<br />
+    Přístup pro všechny nehledě na způsobilost je zásadním aspektem.</h3>
   <footer><cite>Tim Berners-Lee, ředitel W3C a vynálezce World Wide Webu</cite></footer>
 </blockquote>
 
@@ -143,7 +143,7 @@ Webová přístupnost je **vyžadována zákonem** v mnoha situacích.
 
 ## Tvorba přístupného webu {#making}
 
-Webová přístupnost závisí na několika spolupracujících komponentách, včetně webových technologií, prohlížečů a dalších \"uživatelských\" agentů, vývojových nástrojů a webových stránek.
+Webová přístupnost závisí na několika spolupracujících komponentech, včetně webových technologií, prohlížečů a dalších \"uživatelských\" agentů, vývojových nástrojů a webových stránek.
 
 Iniciativa pro webovou přístupnost W3C ([WAI](/get-involved/)) vyvíjí technické specifikace, pokyny, techniky a podpůrné zdroje, které popisují přístupná řešení. Ta jsou považována za mezinárodní standardy pro webovou přístupnost, například <abbr title="Pokyny pro přístupnost webového obsahu (WCAG)">WCAG</abbr> 2.0 je také <abbr title="Mezinárodní organizace pro normalizaci">ISO</abbr> norma: ISO/<abbr title="Mezinárodní elektrotechnická komise">IEC</abbr> 40500.
 

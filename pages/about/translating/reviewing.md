@@ -64,7 +64,7 @@ There are 3 steps to contribute as a reviewer:
 
 ## Step 1: How to find a translation ready for review? {#find}
 
-You can find translations to review in the [“Review needed” view of the dedicated GitHub project {% include_cached external.html %}](https://github.com/orgs/w3c/projects/46/views/9).
+You can find translations to review in the ["Review needed" view of the dedicated GitHub project {% include_cached external.html %}](https://github.com/orgs/w3c/projects/46/views/9).
 
 If you have trouble using this tool, you can contact us at [group-wai-translations@w3.org](mailto:group-wai-translations@w3.org)[^1].
 

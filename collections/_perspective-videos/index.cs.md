@@ -68,7 +68,7 @@ Webová přístupnost je zásadní pro lidi s postižením a užitečná pro vš
 Tato webová stránka poskytuje řadu norem, pokynů a zdrojů,
 které vám pomohou začít:
 
--   [Úvod do webové přístupnosti](/fundamentals/accessibility-intro/)
+-   <u>[Úvod do webové přístupnosti](/fundamentals/accessibility-intro/)</u>
 -   [Jak lidé s postižením používají web](/people-use-web/) - nastiňuje příběhy uživatelů, asistenční technologie a principy přístupnosti
 -   [Tipy, které vám pomohou začít](/tips/) - základní první kroky pro webové designéry, autory a vývojáře
 -   [Obchodní případ](/business-case/) - zdůrazňuje argumenty včetně sociálních, technických, finančních a právních faktorů

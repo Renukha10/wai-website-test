@@ -38,6 +38,11 @@ feedbackmail: wai@w3.org
 footer: >
   <p><strong>Editor:</strong> <a href="https://www.w3.org/People/Shawn/">Shawn Lawton Henry</a>.</p>
   <p>Vyvinuto za spolupráce s Pracovní skupinou pro vzdělání a osvětu (<a href="https://www.w3.org/WAI/about/groups/eowg/">EOWG</a>) a Pracovní skupinou pro pokyny pro přístupnost. (<a href="https://www.w3.org/WAI/about/groups/agwg/">AG WG</a>).</p>
+
+page-link-styles: |
+  a.page-link {
+    text-decoration: underline;
+  }
 ---
 
 {::nomarkdown}
@@ -71,18 +76,24 @@ Rychlé odkazy na zdroje:
 {% include_cached toc.html type="end" %}
 {:/}
 
+<style>
+a.page-link {
+  text-decoration: underline;
+}
+</style>
+
 ## Úvod {#intro}
 
 Pokyny pro zpřístupnění obsahu webu (WCAG) 2 jsou vyvinuté [W3C procesem](/standards-guidelines/w3c-process/) ve spolupráci s jednotlivci a organizacemi z celého světa s cílem poskytnutí jednotného sdíleného standardu pro přístupnost obsahu webu, který splňuje potřeby jednotlivců, organizací a vlád napříč národy.
 
-WCAG dokumenty vysvětlují, jak udělat obsah webu přístupnější pro lidi s postiženími. „Obsah“ webu obecně označuje informace na webové stránce nebo webové aplikaci, včetně:
+WCAG dokumenty vysvětlují, jak udělat obsah webu přístupnější pro lidi s postiženími. „Obsah" webu obecně označuje informace na webové stránce nebo webové aplikaci, včetně:
 
 -   přirozené informace, jako je text, obrázky a zvuky
 -   kódu nebo značek, které definují strukturu, prezentaci atd.
 
 ## Pro koho je WCAG {#for}
 
-WCAG je pro ty, kteří chtějí technický standard. **Nejedná se o úvod do přístupnosti. Odkazy na základní informace jsou k nalezení v [„Kde mám začít?“ v Často kladných otázkách](/standards-guidelines/wcag/faq/#start).**
+WCAG je pro ty, kteří chtějí technický standard. **Nejedná se o úvod do přístupnosti. Odkazy na základní informace jsou k nalezení v [„Kde mám začít?" v Často kladných otázkách](/standards-guidelines/wcag/faq/#start).**
 
 WCAG je primárně určeno pro:
 
@@ -99,7 +110,7 @@ WCAG 2.2 má 13 pokynů. Pokyny jsou uspořádány podle [4 principů: vnímán�
 
 Pro každý pokyn existují testovatelná *kritéria úspěšnosti*. Kritéria úspěchu mají [tři úrovně: A, AA a AAA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels).
 
-Kritéria úspěšnosti určují „soulad“ s WCAG. To znamená, že aby obsah splnil WCAG, musí splňovat kritéria úspěšnosti. Podrobnosti jsou v sekci [Soulad s WCAG](https://www.w3.org/TR/WCAG22/#conformance).
+Kritéria úspěšnosti určují „soulad" s WCAG. To znamená, že aby obsah splnil WCAG, musí splňovat kritéria úspěšnosti. Podrobnosti jsou v sekci [Soulad s WCAG](https://www.w3.org/TR/WCAG22/#conformance).
 
 Krátké shrnutí pokynů WCAG 2 naleznete v **[[Náhledu na WCAG 2]](/standards-guidelines/wcag/glance/)**.
 
@@ -116,20 +127,20 @@ Následující zdroje vám pomohou pochopit a implementovat WCAG a zlepšit př�
 
 ## WCAG 2.0, 2.1, 2.2 {#versions}
 
-Standardy Pokyny pro zpřístupnění obsahu webu (WCAG) jsou stabilní a odkazovatelné, pokud jsou zveřejněny jako webový standard „Doporučení W3C“.
+Standardy Pokyny pro zpřístupnění obsahu webu (WCAG) jsou stabilní a odkazovatelné, pokud jsou zveřejněny jako webový standard „Doporučení W3C".
 
 * [WCAG 2.0](https://www.w3.org/TR/WCAG20/) bylo zveřejněno 11. prosince 2008.
 * [WCAG 2.1](https://www.w3.org/TR/WCAG21/) bylo zveřejněno 5. června 2018 a aktualizace byla zveřejněna 21. září 2023. [WCAG 2 Často kladené otázky](/standards-guidelines/wcag/faq/) obsahuje informace o aktualizaci.
 * [WCAG 2.2](https://www.w3.org/TR/WCAG22/) bylo zveřejněno 5. října 2023.
 
-WCAG 2.0, 2.1 a 2.2 jsou navrženy tak, aby byly „zpětně kompatibilní“, což znamená, že obsah, který splňuje WCAG 2.2, splňuje také WCAG 2.1 a WCAG 2.0. Pokud chcete splnit všechny verze, můžete použít zdroje WCAG 2.2 a nemusíte se zabývat hledáním starších verzí.
+WCAG 2.0, 2.1 a 2.2 jsou navrženy tak, aby byly „zpětně kompatibilní", což znamená, že obsah, který splňuje WCAG 2.2, splňuje také WCAG 2.1 a WCAG 2.0. Pokud chcete splnit všechny verze, můžete použít zdroje WCAG 2.2 a nemusíte se zabývat hledáním starších verzí.
 
 Všechna kritéria úspěšnosti z 2.0 jsou zahrnuta v 2.1 a všechna z 2.1 jsou v 2.2 (kromě 4.1.1, vysvětleno v dalším odstavci).
 * WCAG 2.0 má 12 pokynů.
 * WCAG 2.1 přidává 1 pokyn a 17 kritérií úspěchu, které jsou představeny v [Co je nového v WCAG 2.1](/standards-guidelines/wcag/new-in-21/).
 * WCAG 2.2 přidává 9 kritérií úspěchu, které jsou představeny v [Co je nového v WCAG 2.2](/standards-guidelines/wcag/new-in-22/).
 
-Některé věci se změnily a aktualizace v souvisejících dokumentech jsou zamýšleny s ohledem na podporu zpětné kompatibility v praxi. Hlavní změnou je, že ve WCAG 2.2 je jedno kritérium úspěchu (4.1.1 Analýza syntaxu) zastaralé. Poznámky přidané k seznamu chyb v WCAG 2.1 a WCAG 2.0 to řeší, jak je vysvětleno v [WCAG 2 Často kladených otázkách, 4.1.1 Analýza syntaxu](/standards-guidelines/wcag/faq/#parsing411). WCAG 2.2 také obsahuje poznámky o různých jazycích, více informací naleznete v [WCAG 2 Často kladených otázkách, internacionalizace](/standards-guidelines/wcag/faq/#i18n22).
+Některé věci se změnily a aktualizace v související dokumentech jsou zamýšleny s ohledem na podporu zpětné kompatibility v praxi. Hlavní změnou je, že ve WCAG 2.2 je jedno kritérium úspěchu (4.1.1 Analýza syntaxu) zastaralé. Poznámky přidané k seznamu chyb v WCAG 2.1 a WCAG 2.0 to řeší, jak je vysvětleno v [WCAG 2 Často kladených otázkách, 4.1.1 Analýza syntaxu](/standards-guidelines/wcag/faq/#parsing411). WCAG 2.2 také obsahuje poznámky o různých jazycích, více informací naleznete v [WCAG 2 Často kladených otázkách, internacionalizace](/standards-guidelines/wcag/faq/#i18n22).
 
 WCAG 2.0, WCAG 2.1 a WCAG 2.2 jsou existující standardy. WCAG 2.2 nečiní zastaralým ani nenahrazuje WCAG 2.1 a WCAG 2.1 nečiní zastaralým ani nenahrazuje WCAG 2.0. W3C doporučuje používat nejnovější verzi WCAG.
 
@@ -165,4 +176,4 @@ Navštivte [[WCAG 2 Často kladené otázky]](/standards-guidelines/wcag/faq/) p
 -   **použití WCAG 2 v [dokumentech a softwaru](/standards-guidelines/wcag/faq/#wcag2ict)**
 -   a více...
 
-Informace o raném návrhu Pokynů přístupnosti W3C 3.0 (dříve známé jako „Silver“) naleznete v **[Představení WCAG 3](/standards-guidelines/wcag/wcag3-intro/)**.
+Informace o raném návrhu Pokynů přístupnosti W3C 3.0 (dříve známé jako „Silver") naleznete v **[Představení WCAG 3](/standards-guidelines/wcag/wcag3-intro/)**.

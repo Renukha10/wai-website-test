@@ -211,15 +211,15 @@ footer: >
 
 영상 아래쪽인 캡션 부분에서 자막을 선택하는 방법: 
 
-1. <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom;" alt=""> "Captions"를 선택하세요.
+1. <img src='{{ "/content-images/video-introduction/show-cc.png" | relative_url }}' style="vertical-align: bottom; min-height: 24px; min-width: 24px;" alt=""> "Captions"를 선택하세요.
 
 2. 언어를 선택하세요.
 
 새창으로 자막을 보고 싶을 경우:
 
-1. "Show transcript"을 선택하세요.<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' alt="">
+1. "Show transcript"을 선택하세요.<br><img src='{{ "/content-images/video-introduction/show-transcript.png" | relative_url }}' style="min-height: 24px; min-width: 24px;" alt="">
 
-2. "Language" 드롭다운 메뉴를 사용해 자막을 선택하세요.<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' alt="">
+2. "Language" 드롭다운 메뉴를 사용해 자막을 선택하세요.<br><img src='{{ "/content-images/video-introduction/show-language.png" | relative_url }}' style="min-height: 24px; min-width: 24px;" alt="">
 
 ### 다른 언어로 번역하기
 

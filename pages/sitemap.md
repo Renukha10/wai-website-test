@@ -288,7 +288,7 @@ _To get short descriptions of primary content, see [[WAI Resources]](/resources/
   - [EARL Resources](https://www.w3.org/WAI/ER/earl)
 
 {% include excol.html type="end" %}
-{% include excol.html type="start" id="" %}
+{% include excol.html type="start" %}
 
 ### Archived Support Material
 
@@ -312,7 +312,7 @@ _To get short descriptions of primary content, see [[WAI Resources]](/resources/
 - [Accessibility Information for Specific Technologies](https://www.w3.org/WAI/specific-techs)
 
 {% include excol.html type="end" %}
-{% include excol.html type="start" id="" %}
+{% include excol.html type="start" %}
 
 ### Archived WAI Information
 

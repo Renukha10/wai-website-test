@@ -53,8 +53,8 @@ Das Web barrierefrei zu machen dient Einzelnen, Unternehmen sowie der Gesellscha
 -   Das Inhaltsverzeichnis wurde automatisch erstellt.
 {:toc}
 
-<span class="box-h box-h-simple box-h-full">Verwandte Quelle</span><br>
-{% include video-link.html title="Videoeinführung in das barrierefreie Web und W3C-Standards <em>(4 Minuten)</em>" href="https://www.w3.org/WAI/videos/standards-and-benefits/" src="/content-images/intro-accessibility/video-still-accessibility-intro-16-9.jpg" %}
+<h3 class="box-h box-h-simple box-h-full">Verwandte Quelle</h3>
+{% include video-link.html title="Videoeinführung in das barrierefreie Web und W3C-Standards <em>(4 Minuten)</em>" href="https://www.w3.org/WAI/videos/standards-and-benefits/" src="/content-images/intro-accessibility/video-still-accessibility-intro-16-9.jpg" class="video-link" %}
 
 {::nomarkdown}
 {% include_cached toc.html type="end" %}
