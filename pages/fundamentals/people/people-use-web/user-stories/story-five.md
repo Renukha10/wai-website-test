@@ -39,7 +39,7 @@ acknowledgements: /people-use-web/acknowledgements/ # Do not change this
 # Translate the other words below, including "Date:" and "Editor:"
 # Translate the Working Group name. Leave the Working Group acronym in English.
 footer: >
-  <p>Note about video description: The video on this page does not include synchronized audio description because the visuals only illustrate the audio and do not provide additional information. In this case, audio description would be more distracting than useful to most people, including people who cannot see the visuals. Description of visual information is available in the Text Transcript with Description of Visuals (“descriptive transcript”).</p>
+  <p>Note about video description: The video on this page does not include synchronized audio description because the visuals only illustrate the audio and do not provide additional information. In this case, audio description would be more distracting than useful to most people, including people who cannot see the visuals. Description of visual information is available in the Text Transcript with Description of Visuals ("descriptive transcript").</p>
   <p>First posted as a draft in 1999.</p>
   <p><strong>Editors:</strong> Kevin White and Shadi Abou-Zahra. Previous editors: Judy Brewer and Norah Sinclair. Contributors: Brent Bakken, Jade Matos Carew, Jayne Schurick, Michele Williams, and others in ACKNOWLEDGEMENTS.</p>
   <p>Developed by the Education and Outreach Working Group (<a href="https://www.w3.org/WAI/EO/">EOWG</a>) with support from the <a href="https://www.w3.org/WAI/about/projects/wai-guide/">WAI-Guide Project</a> and <a href="https://www.w3.org/WAI/WAI-AGE/">WAI-AGE Project</a> co-funded by the European Commission (EC).</p>
@@ -112,7 +112,7 @@ but is hesitant to apply because she will have to learn new websites and softwar
 be written in language she can understand, for example using unfamiliar words, as well as
 acronyms and abbreviations. Consistency, writing in plain language, and having small
 paragraphs of information all help Sophie comprehend written content. Outside of work, Sophie
-likes to take her kids to basketball games and has found that buying tickets using the venue’s
+likes to take her kids to basketball games and has found that buying tickets using the venue's
 app is easier because there are fewer options and less clutter.
 
 {::options toc_levels="2..2" /}
@@ -241,9 +241,9 @@ _This video is also available on a W3C server: [Video: Sophie, basketball fan wi
 | Hello! I am Sophie. I have Down Syndrome. I love basketball! I played on my school team, and now I work in a stadium. | A woman speaks directly to the camera. |
 | At work, we use an app for our team. It has a calendar with all our practices and games. My job is to record the scores and stuff like that. I can also use it to chat with the coach and with the players, and we use it to exchange photos and jokes too. | The woman is sitting in a gym, using a mobile phone. |
 | Sometimes, I take longer to read things but this app is really easy to use. The event or name of the player is at the top, so I know where I am in the app. The calendar is also very clear. It shows the name of the month or the number of the week at the top too. Other apps we tried are too confusing – I could never tell where I am and how to get back. | The woman is sitting in a gym, using a basketball app on a mobile phone. |
-| The biggest problem is buying tickets for games. I try to use this app for buying but sometimes I have to use other apps to get tickets. Some of these apps are too hard. When I click on something it goes somewhere else or opens another page. Or, it doesn’t have that blue box at the top and I don’t know where I am or how to get back. Sometimes, it takes too long, I have to start all over again. It’s a real pain. I wish buying tickets could be easier. | The woman is sitting in a gym, scrolling through and using a ticketing app on a mobile phone. |
+| The biggest problem is buying tickets for games. I try to use this app for buying but sometimes I have to use other apps to get tickets. Some of these apps are too hard. When I click on something it goes somewhere else or opens another page. Or, it doesn't have that blue box at the top and I don't know where I am or how to get back. Sometimes, it takes too long, I have to start all over again. It's a real pain. I wish buying tickets could be easier. | The woman is sitting in a gym, scrolling through and using a ticketing app on a mobile phone. |
 | My dream is to become a senior assistant. I know I can do it. Sometimes it is hard for me to write long things but I use the spell-checker every time. It helps me when coaches use words I already know. Otherwise, it takes me even longer to find the words in the dictionary. | The woman is sitting at a desk using a laptop. She is reading a text and using the dictionary function to check words. |
-| You can help make technology accessible to me. Accessibility: It’s about people. | The woman speaks directly to the camera. |
+| You can help make technology accessible to me. Accessibility: It's about people. | The woman speaks directly to the camera. |
 | For more information from the Web Accessibility Initiative on how people with disabilities use digital technology, visit w3.org/WAI/people | Accessibility: It's about people; w3.org/WAI/people |
 
 {% include excol.html type="end" %}

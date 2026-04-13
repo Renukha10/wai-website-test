@@ -109,7 +109,7 @@ Understanding the overlap also strengthens the business case for
 adopting WCAG or MWBP in a website that already complies with one, or
 for adopting both together. See also [Developing a Web Accessibility
 Business Case for Your
-Organization](http://www.w3.org/WAI/bcase/Overview).
+Organization](http://www.w3.org/WAI/bcase/<u>Overview</u>).
 
 ## Resources
 
