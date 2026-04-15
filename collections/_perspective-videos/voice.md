@@ -177,3 +177,8 @@ Learn more {#resources}
     </tr>
   </tbody>
 </table>
+
+<style>
+/* APEX: WCAG 2.4.7 — ensure keyboard focus is visible */
+*:focus-visible { outline: 2px solid #005fcc; outline-offset: 2px; }
+</style>
